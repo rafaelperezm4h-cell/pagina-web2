@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rájate | Comida rápida y ahumados en Concepción</title>
+<meta name="description" content="Rájate: comida rápida y ahumados en Concepción. Delivery y retiro en el local. Atrévete, rájate y disfruta.">
+<meta property="og:title" content="Rájate | Hoy te rajas tú">
+<meta property="og:description" content="Comida rápida y ahumados en Concepción. Atrévete, rájate y disfruta.">
+<meta property="og:image" content="img/logo-rajate.png">
+<link rel="icon" type="image/png" href="img/logo-rajate.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --amarillo:#F8CD1C;
+    --negro:#121212;
+    --negro-2:#1d1d1d;
+    --naranja:#E8481A;
+    --blanco:#FFF8E6;
+    --radio:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Archivo',system-ui,sans-serif;background:var(--negro);color:var(--blanco);line-height:1.5;font-size:17px}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:'Bungee',Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.5px}
+  .contenedor{width:min(1100px,92%);margin:0 auto}
+
+  /* Marca de texto pendiente */
+  .editar{display:inline-block;background:#ff2fa0;color:#fff;font-weight:800;font-size:.75rem;padding:2px 8px;border-radius:6px;letter-spacing:.3px;vertical-align:middle}
+
+  /* Encabezado */
+  header{position:sticky;top:0;z-index:50;background:rgba(18,18,18,.92);backdrop-filter:blur(8px);border-bottom:3px solid var(--amarillo)}
+  .barra{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+  .barra .logo img{height:54px;width:auto}
+  nav ul{list-style:none;display:flex;gap:22px}
+  nav a{text-decoration:none;font-weight:800;text-transform:uppercase;font-size:.9rem}
+  nav a:hover{color:var(--amarillo)}
+  .btn-menu{display:none;background:none;border:2px solid var(--amarillo);color:var(--amarillo);font-family:'Bungee';padding:6px 12px;border-radius:10px;font-size:.85rem}
+
+  /* Botones */
+  .btn{display:inline-block;font-family:'Bungee';text-decoration:none;font-size:1.05rem;padding:16px 26px;border-radius:14px;border:3px solid var(--negro);box-shadow:6px 6px 0 var(--negro);transition:transform .12s,box-shadow .12s;cursor:pointer}
+  .btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--negro)}
+  .btn-amarillo{background:var(--amarillo);color:var(--negro)}
+  .btn-naranja{background:var(--naranja);color:var(--blanco)}
+  .btn-negro{background:var(--negro);color:var(--amarillo);border-color:var(--amarillo);box-shadow:6px 6px 0 var(--amarillo)}
+
+  /* Portada */
+  .portada{background:var(--amarillo);color:var(--negro);overflow:hidden;position:relative}
+  .portada .contenedor{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:60px 0 70px}
+  .portada .chapa{display:inline-block;background:var(--negro);color:var(--amarillo);font-weight:800;text-transform:uppercase;font-size:.85rem;padding:6px 12px;border-radius:8px;transform:rotate(-2deg);margin-bottom:18px}
+  .portada h1{font-size:clamp(2.8rem,9vw,5.6rem);margin-bottom:14px}
+  .portada h1 span{color:var(--naranja);-webkit-text-stroke:2px var(--negro)}
+  .portada p.lema{font-size:1.25rem;font-weight:800;margin-bottom:28px}
+  .portada .botones{display:flex;gap:16px;flex-wrap:wrap}
+  .portada .logo-grande{transform:rotate(4deg);filter:drop-shadow(10px 12px 0 rgba(0,0,0,.25));max-width:320px;margin:0 auto}
+  .cinta{background:var(--negro);color:var(--amarillo);font-family:'Bungee';white-space:nowrap;overflow:hidden;padding:12px 0;border-top:3px solid var(--naranja);border-bottom:3px solid var(--naranja)}
+  .cinta div{display:inline-block;animation:correr 22s linear infinite}
+  .cinta span{margin:0 18px}
+  .cinta span.f{color:var(--naranja)}
+  @keyframes correr{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* Secciones */
+  section{padding:80px 0}
+  .titulo{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:12px}
+  .titulo em{font-style:normal;color:var(--naranja)}
+  .bajada{font-size:1.1rem;opacity:.85;max-width:640px;margin-bottom:40px}
+
+  /* Quiénes somos */
+  .somos .contenedor{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .pasos{display:grid;gap:14px}
+  .paso{background:var(--negro-2);border-left:8px solid var(--amarillo);padding:20px 22px;border-radius:var(--radio)}
+  .paso:nth-child(2){border-color:var(--naranja)}
+  .paso:nth-child(3){border-color:var(--blanco)}
+  .paso h3{font-size:1.5rem;margin-bottom:4px}
+  .paso:nth-child(1) h3{color:var(--amarillo)}
+  .paso:nth-child(2) h3{color:var(--naranja)}
+
+  /* Productos (afiches) */
+  .productos{background:var(--blanco);color:var(--negro)}
+  .filtros{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+  .filtro{font-family:'Bungee';background:transparent;border:3px solid var(--negro);color:var(--negro);padding:8px 16px;border-radius:30px;cursor:pointer;font-size:.85rem}
+  .filtro.activo{background:var(--negro);color:var(--amarillo)}
+  .grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+  .afiche{position:relative;border:3px solid var(--negro);border-radius:var(--radio);overflow:hidden;box-shadow:8px 8px 0 var(--negro);background:var(--amarillo);display:flex;flex-direction:column;min-height:340px}
+  .afiche.naranja{background:var(--naranja);color:var(--blanco)}
+  .afiche.negro{background:var(--negro);color:var(--amarillo)}
+  .afiche .foto{flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;padding:20px;border-bottom:3px solid var(--negro);background:repeating-linear-gradient(-45deg,rgba(0,0,0,.06) 0 14px,transparent 14px 28px);text-align:center}
+  .afiche.negro .foto{border-color:var(--amarillo)}
+  .afiche .foto .icono{font-size:3.4rem}
+  .afiche .texto{padding:18px}
+  .afiche .etiqueta{display:inline-block;font-size:.7rem;font-weight:800;text-transform:uppercase;background:var(--negro);color:var(--amarillo);padding:3px 8px;border-radius:6px;margin-bottom:8px}
+  .afiche.negro .etiqueta{background:var(--amarillo);color:var(--negro)}
+  .afiche h3{font-size:1.6rem;margin-bottom:6px}
+  .afiche p{font-weight:600;font-size:.95rem}
+  .afiche.oculto{display:none}
+
+  /* Cómo pedir */
+  .pedir .opciones{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:36px}
+  .opcion{background:var(--negro-2);border:3px solid var(--amarillo);border-radius:var(--radio);padding:28px}
+  .opcion:nth-child(2){border-color:var(--naranja)}
+  .opcion .icono{font-size:2.6rem;margin-bottom:8px}
+  .opcion h3{font-size:1.6rem;margin-bottom:6px}
+
+  /* Garantía */
+  .garantia{background:var(--naranja);color:var(--blanco);text-align:center}
+  .garantia .sello{display:inline-block;font-family:'Bungee';background:var(--amarillo);color:var(--negro);border:4px solid var(--negro);border-radius:50%;width:150px;height:150px;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;transform:rotate(-8deg);font-size:1.05rem;line-height:1.1;box-shadow:6px 6px 0 var(--negro)}
+  .garantia p{max-width:620px;margin:0 auto;font-size:1.2rem;font-weight:600}
+
+  /* Preguntas frecuentes */
+  .faq details{background:var(--negro-2);border-radius:14px;margin-bottom:12px;border:2px solid #2c2c2c}
+  .faq summary{cursor:pointer;padding:18px 20px;font-weight:800;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:'+';font-family:'Bungee';color:var(--amarillo);font-size:1.3rem}
+  .faq details[open] summary::after{content:'–'}
+  .faq details p{padding:0 20px 18px;opacity:.85}
+
+  /* Llamado final */
+  .final{background:var(--amarillo);color:var(--negro);text-align:center}
+  .final h2{font-size:clamp(2.2rem,8vw,4.2rem);margin-bottom:12px}
+  .final p{font-size:1.2rem;font-weight:800;margin-bottom:28px}
+
+  /* Pie */
+  footer{background:#0a0a0a;padding:50px 0 30px;border-top:4px solid var(--naranja)}
+  footer .contenedor{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center}
+  footer .logo img{height:90px;width:auto}
+  footer .redes{display:flex;gap:12px;flex-wrap:wrap}
+  footer .redes a{text-decoration:none;border:2px solid var(--amarillo);color:var(--amarillo);padding:8px 14px;border-radius:10px;font-weight:800;font-size:.9rem}
+  footer .lugar{font-family:'Bungee';color:var(--amarillo)}
+  footer .legal{grid-column:1/-1;opacity:.6;font-size:.85rem;border-top:1px solid #2a2a2a;padding-top:20px}
+
+  /* Aviso de cookies */
+  .cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:100;background:var(--blanco);color:var(--negro);border:3px solid var(--negro);border-radius:16px;box-shadow:6px 6px 0 var(--naranja);padding:16px 18px;display:none;gap:14px;align-items:center;max-width:720px;margin:0 auto}
+  .cookies.visible{display:flex}
+  .cookies p{font-size:.92rem;flex:1}
+  .cookies button{font-family:'Bungee';background:var(--negro);color:var(--amarillo);border:none;padding:10px 16px;border-radius:10px;cursor:pointer}
+
+  /* Celular */
+  @media (max-width:800px){
+    body{font-size:16px}
+    .btn-menu{display:block}
+    nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--negro);border-bottom:3px solid var(--amarillo)}
+    nav ul.abierto{display:flex}
+    nav li a{display:block;padding:16px 4%}
+    .portada .contenedor{grid-template-columns:1fr;padding:40px 0 50px;text-align:left}
+    .portada .logo-grande{max-width:190px;order:-1;margin:0}
+    .somos .contenedor,.pedir .opciones{grid-template-columns:1fr}
+    section{padding:60px 0}
+    footer .contenedor{grid-template-columns:1fr;text-align:left}
+    .cookies{flex-direction:column;align-items:stretch}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="contenedor barra">
+    <a href="#inicio" class="logo" aria-label="Rájate, ir al inicio"><img src="img/logo-rajate.png" alt="Logo Rájate"></a>
+    <nav>
+      <button class="btn-menu" id="btnMenu" aria-label="Abrir menú">Menú</button>
+      <ul id="menu">
+        <li><a href="#somos">Quiénes somos</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#pedir">Cómo pedir</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- PORTADA -->
+  <section class="portada" id="inicio" style="padding:0">
+    <div class="contenedor">
+      <div>
+        <span class="chapa">🔥 Concepción</span>
+        <h1>Hoy te <span>rajas</span> tú.</h1>
+        <p class="lema">Atrévete, rájate y disfruta.</p>
+        <div class="botones">
+          <a href="#pedir" class="btn btn-negro">Pide ahora</a>
+          <a href="#productos" class="btn btn-naranja">Ver productos</a>
+        </div>
+      </div>
+      <img class="logo-grande" src="img/logo-rajate.png" alt="Rájate">
+    </div>
+  </section>
+
+  <div class="cinta" aria-hidden="true">
+    <div>
+      <span>Ahumados</span><span class="f">🔥</span><span>Hamburguesas</span><span class="f">🔥</span><span>Alitas</span><span class="f">🔥</span><span>Sándwiches</span><span class="f">🔥</span><span>Delivery y retiro</span><span class="f">🔥</span>
+      <span>Ahumados</span><span class="f">🔥</span><span>Hamburguesas</span><span class="f">🔥</span><span>Alitas</span><span class="f">🔥</span><span>Sándwiches</span><span class="f">🔥</span><span>Delivery y retiro</span><span class="f">🔥</span>
+    </div>
+  </div>
+
+  <!-- QUIÉNES SOMOS -->
+  <section class="somos" id="somos">
+    <div class="contenedor">
+      <div>
+        <h2 class="titulo">Rajarse es <em>compartir.</em></h2>
+        <p class="bajada">Rájate es comida rápida hecha con calma: carnes ahumadas, sabores de distintas partes del mundo y porciones para no quedarse con las ganas. Acá nadie come mirando el plato del otro. Acá uno se raja.</p>
+        <p class="bajada"><span class="editar">EDITAR</span> Tu historia en 2 o 3 líneas: por qué partiste y qué te mueve.</p>
+      </div>
+      <div class="pasos">
+        <div class="paso"><h3>Atrévete</h3><p>Prueba algo que nunca habías pedido.</p></div>
+        <div class="paso"><h3>Rájate</h3><p>Invita, comparte y pide para todos.</p></div>
+        <div class="paso"><h3>Disfruta</h3><p>Lo demás no importa por un rato.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="productos" id="productos">
+    <div class="contenedor">
+      <h2 class="titulo">Lo que <em>hay.</em></h2>
+      <p class="bajada">Ahumados y comida rápida. La carta va cambiando, así que síguenos para enterarte primero. <span class="editar">EDITAR</span> Confirma qué productos están disponibles hoy.</p>
+
+      <div class="filtros" role="group" aria-label="Filtrar productos">
+        <button class="filtro activo" data-filtro="todo">Todo</button>
+        <button class="filtro" data-filtro="ahumados">Ahumados</button>
+        <button class="filtro" data-filtro="rapida">Comida rápida</button>
+      </div>
+
+      <div class="grilla">
+        <article class="afiche" data-tipo="ahumados">
+          <div class="foto"><span class="icono">🍗</span><span class="editar">EDITAR: foto</span></div>
+          <div class="texto"><span class="etiqueta">Ahumado</span><h3>Pollo ahumado</h3><p>Pollo entero ahumado, listo para rajarse en la mesa.</p></div>
+        </article>
+        <article class="afiche naranja" data-tipo="ahumados">
+          <div class="foto"><span class="icono">🍖</span><span class="editar">EDITAR: foto</span></div>
+          <div class="texto"><span class="etiqueta">Ahumado</span><h3>Costillas</h3><p>Costillar ahumado para comer con las manos.</p></div>
+        </article>
+        <article class="afiche negro" data-tipo="ahumados">
+          <div class="foto"><span class="icono">🥩</span><span class="editar">EDITAR: foto</span></div>
+          <div class="texto"><span class="etiqueta">Ahumado</span><h3>Brisket</h3><p>Pecho de res ahumado lento.</p></div>
+        </article>
+        <article class="afiche" data-tipo="ahumados">
+          <div class="foto"><span class="icono">🥪</span><span class="editar">EDITAR: foto</span></div>
+          <div class="texto"><span class="etiqueta">Ahumado</span><h3>Pastrami</h3><p>Curado, especiado y ahumado.</p></div>
+        </article>
+        <article class="afiche naranja" data-tipo="ahumados">
+          <div class="foto"><span class="icono">🍺</span><span class="editar">EDITAR: foto</span></div>
+          <div class="texto"><span class="etiqueta">Ahumado</span><h3>Codillo</h3><p>Codillo ahumado con glaseado de cerveza.</p></div>
+        </article>
+        <article class="afiche negro" data-tipo="rapida">
+          <div class="foto"><span class="icono">🍔</span><span class="editar">EDITAR: foto</span></div>
+          <div class="texto"><span class="etiqueta">Comida rápida</span><h3>Hamburguesas</h3><p>Grandes, jugosas y sin pedir permiso.</p></div>
+        </article>
+        <article class="afiche" data-tipo="rapida">
+          <div class="foto"><span class="icono">🔥</span><span class="editar">EDITAR: foto</span></div>
+          <div class="texto"><span class="etiqueta">Comida rápida</span><h3>Alitas</h3><p>Alitas ahumadas para compartir. O no.</p></div>
+        </article>
+        <article class="afiche naranja" data-tipo="rapida">
+          <div class="foto"><span class="icono">🥖</span><span class="editar">EDITAR: foto</span></div>
+          <div class="texto"><span class="etiqueta">Comida rápida</span><h3>Sándwiches</h3><p>Con carnes de la casa.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO PEDIR -->
+  <section class="pedir" id="pedir">
+    <div class="contenedor">
+      <h2 class="titulo">¿Cómo <em>pido?</em></h2>
+      <p class="bajada">Dos formas. Tú eliges cuánto te quieres mover.</p>
+      <div class="opciones">
+        <div class="opcion"><div class="icono">🛵</div><h3>Delivery</h3><p>Te lo llevamos en Concepción. <span class="editar">EDITAR</span> Zonas y horarios de despacho.</p></div>
+        <div class="opcion"><div class="icono">🏃</div><h3>Retiro en el local</h3><p>Pides, pasas y te lo llevas calentito. <span class="editar">EDITAR</span> Horario del local.</p></div>
+      </div>
+      <a href="#" class="btn btn-amarillo" id="btnPedido">Hacer mi pedido</a>
+      <p style="margin-top:14px;opacity:.8"><span class="editar">EDITAR</span> Canal de pedidos: enlace de WhatsApp o Instagram.</p>
+    </div>
+  </section>
+
+  <!-- GARANTÍA -->
+  <section class="garantia">
+    <div class="contenedor">
+      <div class="sello">Garantía<br>Rájate</div>
+      <h2 class="titulo">Si no te gusta, lo arreglamos.</h2>
+      <p>Si algo no te dejó conforme, te devolvemos el total de tu dinero o te lo cambiamos. Así de seguros estamos.</p>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section class="faq" id="preguntas">
+    <div class="contenedor">
+      <h2 class="titulo">Preguntas <em>frecuentes</em></h2>
+      <p class="bajada">Lo que todos preguntan antes de rajarse.</p>
+      <details><summary>¿Dónde están?</summary><p>En Concepción.</p></details>
+      <details><summary>¿Hacen delivery?</summary><p>Sí. También puedes retirar en el local. <span class="editar">EDITAR</span> Zonas de despacho.</p></details>
+      <details><summary>¿Qué pasa si no me gusta?</summary><p>Te devolvemos el total de tu dinero o te lo cambiamos. Sin vueltas.</p></details>
+      <details><summary>¿Cuál es el horario?</summary><p><span class="editar">EDITAR</span> Días y horarios de atención.</p></details>
+      <details><summary>¿Hacen pedidos para empresas o eventos?</summary><p><span class="editar">EDITAR</span> Confirma si ofreces pedidos para empresas y eventos, y cómo cotizar.</p></details>
+    </div>
+  </section>
+
+  <!-- LLAMADO FINAL -->
+  <section class="final">
+    <div class="contenedor">
+      <h2>¿Y? ¿Te vas a rajar?</h2>
+      <p>Atrévete, rájate y disfruta.</p>
+      <a href="#pedir" class="btn btn-negro">Pide ahora</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenedor">
+    <a href="#inicio" class="logo"><img src="img/logo-rajate.png" alt="Rájate"></a>
+    <div>
+      <p class="lugar">Concepción, Chile</p>
+      <p style="opacity:.8">Hoy te rajas tú.</p>
+    </div>
+    <div class="redes">
+      <a href="#" aria-label="Instagram de Rájate">Instagram</a>
+      <a href="#" aria-label="TikTok de Rájate">TikTok</a>
+      <a href="#" aria-label="Facebook de Rájate">Facebook</a>
+      <span class="editar">EDITAR: enlaces</span>
+    </div>
+    <p class="legal">© <span id="anio"></span> Rájate. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" role="dialog" aria-label="Aviso de cookies">
+  <p>Usamos cookies para que la página funcione bien y para saber qué te gusta. Si sigues navegando, aceptas su uso.</p>
+  <button id="aceptarCookies">Dale</button>
+</div>
+
+<script>
+  // Menú en celular
+  const btnMenu = document.getElementById('btnMenu');
+  const menu = document.getElementById('menu');
+  btnMenu.addEventListener('click', () => menu.classList.toggle('abierto'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('abierto')));
+
+  // Filtro de productos
+  document.querySelectorAll('.filtro').forEach(boton => {
+    boton.addEventListener('click', () => {
+      document.querySelectorAll('.filtro').forEach(b => b.classList.remove('activo'));
+      boton.classList.add('activo');
+      const f = boton.dataset.filtro;
+      document.querySelectorAll('.afiche').forEach(a => {
+        a.classList.toggle('oculto', f !== 'todo' && a.dataset.tipo !== f);
+      });
+    });
+  });
+
+  // Aviso de cookies
+  const aviso = document.getElementById('cookies');
+  let aceptadas = false;
+  try { aceptadas = localStorage.getItem('rajate_cookies') === 'si'; } catch (e) {}
+  if (!aceptadas) aviso.classList.add('visible');
+  document.getElementById('aceptarCookies').addEventListener('click', () => {
+    try { localStorage.setItem('rajate_cookies', 'si'); } catch (e) {}
+    aviso.classList.remove('visible');
+  });
+
+  document.getElementById('anio').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
