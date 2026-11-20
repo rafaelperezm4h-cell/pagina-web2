@@ -1,3 +1,5 @@
 # Rájate – Página web
 
-Tienda online de Rájate: queso de cabra, pan de masa madre y más.
+Página web de Rájate: comida rápida y ahumados en Concepción.
+
+*Atrévete, rájate y disfruta.*
