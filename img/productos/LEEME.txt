@@ -1,0 +1,13 @@
+Fotos de productos de la carta.
+Guarda aquí cada foto con estos nombres exactos (formato .jpg, idealmente vertical 4:5, ~1200 px de alto y menos de 300 KB):
+
+pollo-ahumado.jpg
+costillas.jpg
+brisket.jpg
+pastrami.jpg
+codillo.jpg
+hamburguesas.jpg
+alitas.jpg
+sandwiches.jpg
+
+Si una foto no está, la página muestra un recuadro vacío en su lugar.
