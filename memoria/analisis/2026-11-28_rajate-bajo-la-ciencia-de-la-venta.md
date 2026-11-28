@@ -17,7 +17,7 @@
 ## Conclusión en 5 líneas
 1. **El problema de Rájate no es el producto, es el deseo sin canalizar.** De 220 respuestas que no compran, la razón número uno es "no le entusiasma lo suficiente" (69), no el precio. Schwartz diría: el deseo existe; falta conectarlo con una ocasión. La publicidad tiene que dar **una razón y un momento para pedir**.
 2. **Cada segmento está en un nivel de conciencia distinto**, así que un mismo mensaje no sirve para todos. El error más caro sería hablarle de "ahumado" a quien piensa que ahumado = pesado.
-3. **La marca hoy no tiene activos distintivos consistentes**: dos logos, varios colores y seis frases distintas. Según Byron Sharp, eso hace que cada peso en publicidad rinda menos. **Es lo primero que hay que ordenar.**
+3. **La marca hoy no tiene activos distintivos consistentes**: el logo de bloques y la mano todavía no forman un sistema, y hay varios colores y frases. Según Byron Sharp, eso hace que cada peso en publicidad rinda menos. **Es lo primero que hay que ordenar, con un diseñador.**
 4. **Lo más fuerte que tiene Rájate es social**: la vaca, la cuadrilla, el partido, "rajarse". El principio de **unidad** de Cialdini es su ventaja natural.
 5. **Lo más débil es la prueba y la autoridad**: casi no hay reseñas reales, oficio mostrado ni garantía visible. Esto frena a los que dicen "tal vez" (142 respuestas).
 
@@ -64,16 +64,20 @@ Inventario de lo que hoy usa Rájate:
 | Logo | Logo de bloques amarillo (web, `img/logo-rajate.png`) **y** logo manuscrito con la mano (cajas kraft y negra) | La gente no conecta una pieza con la otra |
 | Mano 🤙 | Guante blanco con contorno negro (caja kraft), versión amarilla (caja negra), ninguna en la web | Es el mejor activo y todavía no está fijo |
 | Color | Amarillo canario (guía), negro mate con dorado (empaque), kraft, propuestas nuevas de web | Sin un código de color no hay recuerdo |
-| Frases | "Atrévete, rájate y disfruta" (jubilada, pero sigue en la web), "Hoy te rajas tú", "El humo habla por mí", "Sácate · Sorpréndete", "Alta cocina en tu mesa", "Llegó tu hora" | Seis frases dividen la memoria; "Alta cocina" contradice "nunca gourmet" |
+| Frases | "Atrévete, rájate y disfruta" (vigente), "Hoy te rajas tú", "El humo habla por mí", "Sácate · Sorpréndete", "Alta cocina en tu mesa", "Llegó tu hora" | Seis frases dividen la memoria; "Alta cocina" contradice "nunca gourmet" |
 
 **Diagnóstico:** con 923 mil a 1,1 millones de adultos alcanzables en Gran Concepción, Rájate necesita que **cualquier pieza se reconozca en un segundo sin leer el nombre**. Hoy no pasa.
 
-**Recomendación (antes de gastar en anuncios):**
-1. **Un logo:** el manuscrito "Rájate" con la mano, que es el que usan las cajas.
-2. **Una mano:** el guante 🤙 en una sola versión fija, redibujada en vector.
-3. **Un par de colores:** decidir si el amarillo canario sigue siendo el color de marca. La guía dice que sí, pero Rafa lo rechazó en la web.
-4. **Una frase:** elegir una sola. Propuesta: **"El humo habla por mí"** para la marca y **"Llegó tu hora"** como llamado a la acción.
-5. **Todo lo demás se jubila** y se borra de la web y los empaques nuevos.
+**Recomendación, actualizada el 2026-11-28 con la decisión de Rafa:**
+1. **El logo de bloques vertical "RÁJATE" se queda** (le encanta). La mano 🤙 también se queda.
+2. **El trabajo del diseñador:** armar un **sistema** donde el logo de bloques y la mano funcionen juntos. Por ejemplo:
+   - logo completo: bloques + mano;
+   - versión corta: solo la mano, para ícono, sticker y favicon;
+   - versión horizontal: para la caja.
+   Siempre con las mismas proporciones y colores.
+3. **Colores:** definirlos con el diseñador, con códigos exactos.
+4. **Frases:** "Atrévete, rájate y disfruta" está vigente. Elegir **una principal** y que las otras sean secundarias, con un uso claro para cada una. "Alta cocina en tu mesa" choca con "nunca gourmet": conviene sacarla.
+5. Mientras no esté el diseño final, usar siempre las mismas versiones actuales, sin inventar variantes nuevas.
 
 **Puntos de entrada a la categoría** (los momentos en que alguien piensa "¿qué comemos?"): las 13 estrategias ya los cubren bien. Están el fin de turno, el partido, el viernes en la oficina, el almuerzo sin tiempo, el domingo y la colación del gym. **Esa es una fortaleza del informe.**
 
@@ -102,14 +106,14 @@ Inventario de lo que hoy usa Rájate:
 |---|---|---|
 | "Ahumado" asusta a los mayores, pero la marca vive del humo | Puede espantar al 20 % de la plata de prueba | Mensaje por segmento: a mayores y familias, "blandito y liviano"; el humo se muestra, no se nombra |
 | Seis frases y dos logos | La publicidad rinde menos | Ordenar los activos (sección 4) antes de las pruebas pagadas del 28-12 |
-| La web dice "Atrévete, rájate y disfruta" (jubilada) y habla de Concepción sin local ni horario definido | Confunde y no vende | Actualizar cuando estén el logo y la frase fijos |
+| La web habla de Concepción sin local ni horario definido | No vende | Completar los datos del local cuando estén |
 | Rafa en Puerto Natales y Luisa llega en Navidad | Sin quien grabe no hay contenido | Grabar en bloque al estar en Concepción; mientras, que la cuenta de Rájate sostenga E7, E8, E9, E11 y E12 |
 | Los datos son simulados | Se puede decidir sobre supuestos | La encuesta real del 30-11 y los códigos mandan sobre este análisis |
 
 ## Las 7 acciones en orden
 | # | Acción | Por qué (marco) | Cómo se mide | Cuándo |
 |---|---|---|---|---|
-| 1 | Fijar los activos: un logo, una mano, colores y una frase | Sharp | Que 10 personas reconozcan una pieza sin el nombre | Antes del 28-12 |
+| 1 | Diseñador: sistema logo de bloques + mano, colores y frase principal | Sharp | Que 10 personas reconozcan una pieza sin el nombre | Antes del 28-12 |
 | 2 | Que cada anuncio abra con 2 segundos de antojo (sonido, vapor, corte) | Kahneman, Sistema 1 | Retención a los 3 s y guardados a las 48 h | Desde las pruebas |
 | 3 | Un mensaje por nivel de conciencia (tabla 1) | Schwartz | Costo por pedido por código | Semanas 5–6 |
 | 4 | Juntar prueba social real y grabar la serie de oficio | Cialdini (prueba y autoridad) | Conversión de los "tal vez" (códigos VACA, ALMUERZO, CALIENTE) | Desde el primer pedido |

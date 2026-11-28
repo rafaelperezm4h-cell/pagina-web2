@@ -24,10 +24,20 @@ Rájate es **solo comida**. Pregunta antes de mezclar con otros proyectos de Raf
 - **Emoción antes que transacción.** Marca segura, nunca "placer culposo".
 - **Autenticidad:** el fuego real, el espacio real y Rafa a cámara son el activo. Lo generado con IA quedó genérico.
 - **Gancho vigente:** "El humo habla por mí... Rájate." Slogan explorado: "Rájate. Donde tú decides."
+- **"Atrévete, rájate y disfruta" SIGUE VIGENTE** (Rafa, 2026-11-28; la nota de "jubilado" de la Guía Maestra está mal). **El orden importa y cuenta una historia:**
+  1. **Atrévete:** a probar algo nuevo. En Chile todos comen lo mismo (italiano, churrasco, chacarero, completo, mechada, as). Rájate es totalmente distinto.
+  2. **Rájate:** compártelo e invita.
+  3. **Disfruta.**
+  En palabras de Rafa: **"Primero hay que atreverse a rajarse."**
+- **Posicionamiento: "la nueva comida rápida".** Rájate no compite dentro del sándwich chileno de siempre: es otra categoría. Esto calza con el problema que ataca la marca (el miedo a probar lo desconocido) y con la etapa de sofisticación del mercado (Schwartz): no se promete "más rico", se ofrece algo **nuevo**.
 - **No usar:**
-  - "Rájate, atrévete y disfruta" (jubilado por desgaste);
   - frases inventadas por otras IA (por ejemplo "Cofradía del Humo");
   - publicidad tipo foto más precio.
+
+## Logo y mano (estado 2026-11-28)
+- **Logo de bloques vertical "RÁJATE"** (el de `img/logo-rajate.png`): a Rafa le encanta ("está filete"). **Se queda.**
+- **La mano 🤙:** es el símbolo y se queda, pero todavía no tiene diseño final (la idea está en las cajas).
+- **Lo que falta:** que el logo de bloques y la mano funcionen juntos, como un sistema. Rafa lo va a ver con un **diseñador de logos**.
 
 ## Productos (estado)
 | Línea | Estado |
