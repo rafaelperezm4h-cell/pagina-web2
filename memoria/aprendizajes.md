@@ -48,6 +48,8 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | **El brisket es el sabor de Rájate** y la base de toda la línea. No dejarlo fuera por costo o tiempo: resolver el riesgo, no sacar el producto. | "el brisket es fundamental… es el sabor" | alta | 2026-11-28 |
 | **Rájate tiene que guiar al cliente:** la gente nueva compra con desconfianza. Probar en pequeño (mini) antes de comprar grande. | "las personas nos van a comprar por desconfianza" | alta | 2026-11-28 |
 | Antes de dejar fuera un producto clásico (alitas, brisket), **preguntar**: para él son pilares de la carta. | Corrigió dos veces el plan | alta | 2026-11-28 |
+| **Se dispersa con ideas nuevas y lo sabe:** pidió que lo pare en seco y que se trabaje solo el Plan de Apertura hasta definirlo. | "te prohíbo que avancemos" | alta | 2026-11-28 |
+| Al hablar usa **ejemplos** de montos o productos para explicar; no son decisiones. | Lo aclaró varias veces | alta | 2026-11-28 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Su vocabulario

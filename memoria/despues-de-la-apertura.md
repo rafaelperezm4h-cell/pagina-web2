@@ -1,0 +1,10 @@
+# Después de la apertura
+
+Ideas que Rafa propone mientras se define el Plan de Apertura. Se anotan aquí y **no se trabajan** hasta que el plan esté cerrado (regla de Rafa, 2026-11-28).
+
+| Fecha | Idea | Nota |
+|---|---|---|
+| 2026-11-28 | Wagyu y Angus a pedido (hamburguesa, dip, salsa de wagyu) | Con pago anticipado |
+| 2026-11-28 | Sushi, mariscos y tortas | Más adelante |
+| 2026-11-28 | Pastrami, codillo, kimchi, Fusión K, Línea Mar | Rájate Lab, mes 2 en adelante |
+| 2026-11-28 | Automatizar WhatsApp (n8n, agente Brasa) | Después de 2 semanas de piloto a mano |
