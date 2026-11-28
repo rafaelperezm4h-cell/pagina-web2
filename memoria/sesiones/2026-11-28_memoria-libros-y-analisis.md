@@ -15,7 +15,10 @@
 5. Corrección de ubicación: nació en Chillán Viejo y hoy el mercado es Gran Concepción.
 
 ## Dónde quedó
-- Esperando que elija **logo** (bloques o manuscrito con la mano), **color** y **frase**. Propuesta: el manuscrito con la mano y "El humo habla por mí".
+- **Decidido por Rafa:**
+  - el **logo de bloques vertical se queda** y la mano 🤙 también;
+  - **"Atrévete, rájate y disfruta" está vigente**.
+- Falta un **diseñador de logos** que arme el sistema logo + mano. Ofrecerle un brief para el diseñador.
 - Pendientes las "3 preguntas" del reel de Schwartz (que mande el texto o el audio).
 - Pendiente su opinión del proyecto en Lovable.
 - Pendientes las decisiones de la sección 11 del informe de segmentación (presupuesto, avatares, precios, local).

@@ -23,7 +23,11 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 
 | **Tensión por resolver:** la Guía Maestra dice "estética oscura, color amarillo canario"; en la web rechazó el amarillo/naranjo/negro por genérico. Preguntarle si el amarillo sigue en el logo y el empaque pero no como fondo de la web. | Guía Maestra (2026-11-08) vs. esta sesión | baja | 2026-11-28 |
 | Rájate es **rock, calle y fuego**: premium para gente común, humor sarcástico, nunca gourmet ni pretencioso. | Guía Maestra | alta | 2026-11-08 |
-| "Rájate, atrévete y disfruta" está **jubilado**. Gancho vigente: "El humo habla por mí... Rájate." | Guía Maestra | alta | 2026-11-08 |
+| **Orden y sentido de la frase:** "Atrévete, rájate y disfruta". Primero atreverse (a probar algo distinto al italiano, churrasco, chacarero, completo, mechada o as), luego rajarse y luego disfrutar. Rájate es **"la nueva comida rápida"**. Nunca escribir la frase en otro orden. | "Primero hay que atreverse a rajarse… Es la nueva comida rápida." | alta | 2026-11-28 |
+| **"Atrévete, rájate y disfruta" está vigente.** Él nunca lo jubiló; la nota de la Guía Maestra estaba mal. "El humo habla por mí" también existe como gancho. | "yo no sé en qué momento te dije que no" | alta | 2026-11-28 |
+| **Le encanta el logo de bloques vertical "RÁJATE"** ("está filete"). Quiere que conviva con la mano; lo va a ver con un diseñador. | Dicho directo | alta | 2026-11-28 |
+| El rechazo al amarillo/naranjo/negro era para **el fondo y el estilo de la web**, no para el logo de bloques. | Él quiere mantener el logo | media | 2026-11-28 |
+| **Lección:** no tomes como decisión suya algo escrito en sus docs que él no confirmó. Algunos docs tienen notas de otros chats. Ante la duda, pregúntale. | Corrección de la frase | alta | 2026-11-28 |
 | El fuego real, el local real y Rafa a cámara valen más que lo generado con IA. | Guía Maestra | alta | 2026-11-08 |
 
 ## Forma de trabajar
