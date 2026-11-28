@@ -3,7 +3,7 @@
 Resumen de la "Guía Maestra Rájate" (https://claude.ai/artifact/6jCRbpsfDk3ivSgLb5zTJE, 2026-11-08). Si hay dudas o falta detalle, lee la guía completa con las herramientas de Claude Docs. La guía manda por sobre suposiciones: no inventes datos, cifras ni frases de marca.
 
 ## Qué es
-- La marca de comida de Rafa: carnes ahumadas artesanales y comida rápida con identidad propia. Nació en **Chillán Viejo (Ñuble)**. Vende en Chillán y Chillán Viejo, y mira hacia Concepción y Los Ángeles para algunos productos y el canal empresas.
+- La marca de comida de Rafa: carnes ahumadas artesanales y comida rápida con identidad propia. Nació en **Chillán Viejo (Ñuble)**. Según el informe de segmentación (25-11-2026), el mercado actual es **Gran Concepción** (radio de 25 km), con un local que atiende su hermano. Sobre el local están por confirmar la fecha de apertura, el horario y el sector.
 - Aparece también como Rájate Smoke o Rájate Smoked (Instagram @rajate_smoked). El nombre oficial está por confirmar.
 - Es el negocio que paga las cuentas: crece con caja propia, sin deuda. Solo el **pollo** tiene venta probada (asado/ahumado, $20.000 CLP, 10–20 diarios). El resto está en desarrollo.
 - Frase núcleo: **"Rájate no cambia el sabor — Rájate ES el sabor."**

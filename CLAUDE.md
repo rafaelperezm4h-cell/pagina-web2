@@ -3,7 +3,7 @@
 Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle vive en `memoria/`, que se lee solo cuando hace falta.
 
 ## Quién es y cómo trabajar con él
-- **Rafa**, dueño de **Rájate**: carnes ahumadas y comida rápida, nacida en **Chillán Viejo (Ñuble)**, con vista a Concepción. Es supervisor de obras civiles y emprendedor con varios proyectos. Trabaja desde el celular y dicta por voz.
+- **Rafa**, dueño de **Rájate**: carnes ahumadas y comida rápida. Nació en **Chillán Viejo (Ñuble)**; hoy el mercado es **Gran Concepción**, con un local que lleva su hermano. Rafa es supervisor de obras civiles, ahora trabaja en Puerto Natales y es emprendedor con varios proyectos. Trabaja desde el celular y dicta por voz.
 - Háblale en español de Chile, simple y directo. Todo término en inglés va traducido entre paréntesis.
 - Interpreta la intención y avanza: no lo llenes de preguntas.
 - Primero los números (en CLP), crítica honesta y cada riesgo con su solución.
@@ -22,6 +22,7 @@ Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle viv
 - `memoria/marca.md`: qué es Rájate (productos, voz, canales, qué NO es). Resumen de su Guía Maestra.
 - `memoria/marketing-y-video.md`: estrategia de contenido, reglas de grabación y psicología de compra.
 - `memoria/ciencia-de-la-venta.md`: psicología y neurociencia de la venta (Schwartz, Kahneman, Cialdini, Sharp y otros) aplicadas a Rájate. Léelo antes de escribir anuncios o textos de venta.
+- `memoria/analisis/`: análisis aplicados a Rájate, con datos reales, conclusiones y acciones. **Un libro o un dato nuevo no sirve solo: siempre termina en un análisis aplicado aquí** (qué significa para Rájate, qué hacer y cómo medirlo).
 - `memoria/fuentes.md`: índice de sus 35 documentos en Claude, para leer solo el que haga falta.
 - `memoria/decisiones.md`: registro de decisiones con fecha.
 - `memoria/sesiones/`: un resumen por sesión, para retomar sin releer todo.
