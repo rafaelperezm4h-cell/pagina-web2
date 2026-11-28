@@ -5,6 +5,9 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 ## 2026-11-28 (plan de apertura)
 - Rafa decide **cortar el soñar y enfocarse en la apertura del local**. Kimchi, Fusión K, Línea Mar, sushi, mariscos y tortas pasan al **Rájate Lab** (mes 2 en adelante).
 - Fijos confirmados por Rafa: **pollo, costillas BBQ ahumadas con glaseados y papas fritas**. Falta elegir 3 hamburguesas, 3 sándwiches, pizzas, salsas y bebidas (propuesta en el doc).
+- Sushi, mariscos y tortas: más adelante. **Grano & Miga queda fuera** de este plan.
+- Wagyu y Angus: a pedido y en formatos accesibles (hamburguesa, dip, salsa), después de la apertura.
+- Nada se automatiza (n8n, Brasa) antes de 2 semanas de piloto a mano.
 - Doc: [Plan de Apertura Rájate](https://claude.ai/artifact/57c5tBNXC26k26oLtSbb3J) (carta, combos, venta, marketing, preapertura, apertura y métricas). Es una propuesta; Rafa debe confirmar.
 
 ## 2026-11-27 (chat "Saludo Cariñoso", revisado el 28-11)
