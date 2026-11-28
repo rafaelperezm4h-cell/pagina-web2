@@ -5,6 +5,9 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 ## 2026-11-28 (plan de apertura)
 - Rafa decide **cortar el soñar y enfocarse en la apertura del local**. Kimchi, Fusión K, Línea Mar, sushi, mariscos y tortas pasan al **Rájate Lab** (mes 2 en adelante).
 - Fijos confirmados por Rafa: **brisket, pollo, costillas BBQ ahumadas con glaseados y papas fritas**. **El brisket es el sabor central:** va en hamburguesas, pizzas, sándwiches y papas, y abastece a toda la línea (Rafa, 28-11). Falta elegir 3 hamburguesas, 3 sándwiches, pizzas, salsas y bebidas (propuesta en el doc).
+- **Alitas en la apertura** (tutitos y alitas): dos versiones, **ahumadas** (baño de humo) y **fritas** (cocidas y fritas, sin humo), ambas envueltas en salsa.
+- **4 hamburguesas:** 3 de vacuno + **La Crispy de pollo apanado frito**. Los agregados y combinaciones se definen después.
+- **Preapertura con degustación en mini** (mini burgers, mini sándwiches, mini papas, alitas, salsas y dips): Rájate guía al cliente, que compra con desconfianza. La caja "Atrévete" para vender queda para después de la apertura.
 - **Línea BBQ de la casa entra a la apertura:** trío de salsas frutales (cereza-ajo-jengibre, durazno chipotle, piña sriracha) + rubs de la cocina. Se usan en el local, se ofrecen con cada carne y se venden en botella/frasco y por la web. "Aunque vendamos una al mes, las tenemos que tener." Falta la cata a ciegas. Base: investigación "Salsas BBQ Rájate — investigación de las más vendidas" (26-11, PDF que mandó Rafa).
 - Sushi, mariscos y tortas: más adelante. **Grano & Miga queda fuera** de este plan.
 - Wagyu y Angus: a pedido y en formatos accesibles (hamburguesa, dip, salsa), después de la apertura.
