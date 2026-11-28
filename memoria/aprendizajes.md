@@ -21,6 +21,11 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | No le gustó la **paleta terrosa y apagada** (corteza, rosado carne, miga). Probablemente prefiere tonos más ricos y apetitosos. | "No, los colores no me gustaron" | media | 2026-11-22 |
 | Prefiere **minimalismo con toques futuristas** y tonos bajados. | Lo pidió para la primera versión de la web | media (después pidió más capas y textura) | 2026-11-22 |
 
+| **Tensión por resolver:** la Guía Maestra dice "estética oscura, color amarillo canario"; en la web rechazó el amarillo/naranjo/negro por genérico. Preguntarle si el amarillo sigue en el logo y el empaque pero no como fondo de la web. | Guía Maestra (2026-11-08) vs. esta sesión | baja | 2026-11-28 |
+| Rájate es **rock, calle y fuego**: premium para gente común, humor sarcástico, nunca gourmet ni pretencioso. | Guía Maestra | alta | 2026-11-08 |
+| "Rájate, atrévete y disfruta" está **jubilado**. Gancho vigente: "El humo habla por mí... Rájate." | Guía Maestra | alta | 2026-11-08 |
+| El fuego real, el local real y Rafa a cámara valen más que lo generado con IA. | Guía Maestra | alta | 2026-11-08 |
+
 ## Forma de trabajar
 | Aprendizaje | Evidencia | Confianza | Fecha |
 |---|---|---|---|

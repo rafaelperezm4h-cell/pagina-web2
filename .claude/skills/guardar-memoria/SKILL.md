@@ -16,9 +16,10 @@ Objetivo: que la próxima sesión parta sabiendo todo lo de esta, sin releer la 
    - Si uno ya existe y se confirmó, sube su confianza en vez de duplicarlo.
    - Si se contradice, corrígelo y anota la fecha.
    - Escribe la evidencia con sus palabras, cuando sea posible.
-3. **No guardes** datos sensibles (contraseñas, claves, correos, teléfonos privados) ni detalles que no sirvan para la próxima vez.
-4. **Mantén `CLAUDE.md` corto:** solo cambia ahí reglas generales que deban aplicarse siempre.
-5. **Sube los cambios:** commit en la rama de la sesión y push.
-6. **Deja el PR listo:**
+3. **Si en la sesión entró un libro, un estudio o datos nuevos,** no basta con resumirlos. Escribe o actualiza un análisis en `memoria/analisis/` con qué significa para Rájate, qué hacer y cómo medirlo.
+4. **No guardes** datos sensibles (contraseñas, claves, correos, teléfonos privados) ni detalles que no sirvan para la próxima vez.
+5. **Mantén `CLAUDE.md` corto:** solo cambia ahí reglas generales que deban aplicarse siempre.
+6. **Sube los cambios:** commit en la rama de la sesión y push.
+7. **Deja el PR listo:**
    - Si no existe un PR abierto de esta rama hacia `main`, créalo con el título "Memoria: <tema>". Si ya existe, el push lo actualiza.
-7. **Avísale en 2 o 3 líneas:** qué guardaste y que apruebe el PR en GitHub (botón "Merge pull request") para que la próxima sesión lo vea.
+8. **Avísale en 2 o 3 líneas:** qué guardaste y que apruebe el PR en GitHub (botón "Merge pull request") para que la próxima sesión lo vea.
