@@ -7,7 +7,7 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 - Primer análisis aplicado: `analisis/2026-11-28_rajate-bajo-la-ciencia-de-la-venta.md`. Conclusión principal: antes de las pruebas pagadas (28-12) hay que fijar los activos de marca (un logo, una mano, colores y una frase).
 - Regla: cada libro o dato nuevo termina en un análisis aplicado a Rájate, no solo en un resumen.
 - Ubicación: Rájate nació en **Chillán Viejo**; el mercado actual es **Gran Concepción**. El lema "Atrévete, rájate y disfruta" está jubilado; `index.html` aún lo usa y hay que cambiarlo.
-- Los libros de marketing, neurociencia y psicología de venta no están en ningún doc: pedirle los videos de nuevo.
+- Libros de marketing, neurociencia y psicología de venta: **ya están** en `ciencia-de-la-venta.md` (Schwartz, Kahneman, Cialdini, Sharp, Ariely, Berger, neuromarketing) y aplicados en `analisis/`. Los libros nuevos que mande se suman ahí.
 - Se crea la memoria del proyecto en el repo (`CLAUDE.md` + `memoria/`) para que funcione en las sesiones en la nube desde el celular.
 - ECC completo (plugin `ecc@ecc`) no se activa en la nube, porque lo que aprende se borra al cerrar cada sesión. Queda pendiente instalarlo en un computador. Desde ECC se copió solo la skill `brand-discovery`.
 - La memoria entra a `main` mediante PR, y el dueño los aprueba en GitHub.
