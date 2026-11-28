@@ -6,6 +6,8 @@
 | Doc | Para qué leerlo |
 |---|---|
 | [Guía Maestra Rájate](https://claude.ai/artifact/6jCRbpsfDk3ivSgLb5zTJE) | Todo sobre la marca. Resumen en `marca.md` |
+| [Plan de Apertura Rájate](https://claude.ai/artifact/57c5tBNXC26k26oLtSbb3J) | Carta de apertura, combos, venta por WhatsApp, marketing y preapertura (2026-11-28) |
+| [Plan de Apertura — presentación](https://claude.ai/artifact/7JK86CxDMErAfAmcMbVGaJ) | La misma estrategia en 14 láminas, con la Caja Atrévete |
 | [Cuaderno Rájate — Comidas, recetas y productos](https://claude.ai/artifact/1Rv8Gp6eiKtc7uABxjgmQe) | Recetas y productos aprobados |
 | [Manual audiovisual](https://claude.ai/artifact/NG84M7RD7ZiseDnxn8Fuc8) | Cualquier video o reel. Resumen en `marketing-y-video.md` |
 | [Web Rájate — Análisis, ideas y prompt maestro](https://claude.ai/artifact/YUwSjg67rBegFi1M5PXhgi) | Web: 8 conceptos, psicología de compra, prompt maestro |

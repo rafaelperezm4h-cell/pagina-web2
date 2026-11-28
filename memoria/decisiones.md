@@ -2,6 +2,27 @@
 
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
+## 2026-11-28 (plan de apertura)
+- **Regla de foco:** solo se trabaja el Plan de Apertura hasta que esté definido. Ideas nuevas van a `despues-de-la-apertura.md`.
+- Rafa decide **cortar el soñar y enfocarse en la apertura del local**. Kimchi, Fusión K, Línea Mar, sushi, mariscos y tortas pasan al **Rájate Lab** (mes 2 en adelante).
+- Fijos confirmados por Rafa: **brisket, pollo, costillas BBQ ahumadas con glaseados y papas fritas**. **El brisket es el sabor central:** va en hamburguesas, pizzas, sándwiches y papas, y abastece a toda la línea (Rafa, 28-11). Falta elegir 3 hamburguesas, 3 sándwiches, pizzas, salsas y bebidas (propuesta en el doc).
+- **Caja Atrévete** (todo en mini: mini burgers, mini sándwiches, alitas, mini papas, salsas) como producto de entrada para que nos conozcan: $3.000 / $5.000 / $10.000 (ejemplos, a costear). Se vende fuerte en preapertura y apertura.
+- Presentación: [Plan de Apertura Rájate (láminas)](https://claude.ai/artifact/7JK86CxDMErAfAmcMbVGaJ), 14 láminas, fotos de referencia de Unsplash, sin logo.
+- **Alitas en la apertura** (tutitos y alitas): dos versiones, **ahumadas** (baño de humo) y **fritas** (cocidas y fritas, sin humo), ambas envueltas en salsa.
+- **4 hamburguesas:** 3 de vacuno + **La Crispy de pollo apanado frito**. Los agregados y combinaciones se definen después.
+- **Preapertura con degustación en mini** (mini burgers, mini sándwiches, mini papas, alitas, salsas y dips): Rájate guía al cliente, que compra con desconfianza. La caja "Atrévete" para vender queda para después de la apertura.
+- **Línea BBQ de la casa entra a la apertura:** trío de salsas frutales (cereza-ajo-jengibre, durazno chipotle, piña sriracha) + rubs de la cocina. Se usan en el local, se ofrecen con cada carne y se venden en botella/frasco y por la web. "Aunque vendamos una al mes, las tenemos que tener." Falta la cata a ciegas. Base: investigación "Salsas BBQ Rájate — investigación de las más vendidas" (26-11, PDF que mandó Rafa).
+- Sushi, mariscos y tortas: más adelante. **Grano & Miga queda fuera** de este plan.
+- Wagyu y Angus: a pedido y en formatos accesibles (hamburguesa, dip, salsa), después de la apertura.
+- Nada se automatiza (n8n, Brasa) antes de 2 semanas de piloto a mano.
+- Doc: [Plan de Apertura Rájate](https://claude.ai/artifact/57c5tBNXC26k26oLtSbb3J) (carta, combos, venta, marketing, preapertura, apertura y métricas). Es una propuesta; Rafa debe confirmar.
+
+## 2026-11-27 (chat "Saludo Cariñoso", revisado el 28-11)
+- **Venta guiada por WhatsApp:** "¿Para quién te querís rajar?", 2 preguntas en un solo mensaje, 2 propuestas (con picante y sin) y 1 sola oferta al final. Sin menús numerados, con emojis y directo.
+- **Combos fijos detrás del flujo** (no personalizados), para no colapsar la cocina.
+- **Honestidad y trazabilidad:** no vender como wagyu lo que no es; mostrar el origen de la carne. Wagyu y Angus solo a pedido.
+- Análisis y riesgos: `analisis/2026-11-28_venta-guiada-whatsapp.md`.
+
 ## 2026-11-28 (corrección de Rafa)
 - **"Atrévete, rájate y disfruta" sigue vigente.** Se anula lo dicho antes sobre que estaba jubilado.
 - **Logo de bloques vertical: se queda.** La mano 🤙 también. Falta un diseñador que los haga funcionar juntos.

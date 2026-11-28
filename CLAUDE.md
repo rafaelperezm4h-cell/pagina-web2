@@ -12,6 +12,10 @@ Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle viv
 - Cuida sus tokens y créditos: lee solo los archivos de `memoria/` que la tarea necesita.
 - **Antes de proponer algo de diseño o marca, lee `memoria/aprendizajes.md`.** Ahí está lo que le gusta y lo que ya rechazó.
 
+## Foco actual (regla de Rafa, 2026-11-28)
+- **Solo se trabaja sobre el Plan de Apertura** ([doc](https://claude.ai/artifact/57c5tBNXC26k26oLtSbb3J) · [presentación](https://claude.ai/artifact/7JK86CxDMErAfAmcMbVGaJ)) hasta que esté definido.
+- Si Rafa propone otro producto, idea o proyecto, **páralo en seco**: anótalo en `memoria/despues-de-la-apertura.md` y vuelve al plan. Él lo pidió así explícitamente.
+
 ## Protocolo de memoria (obligatorio)
 1. **Al empezar:** si continúa un trabajo anterior, lee la sesión más reciente en `memoria/sesiones/` (o usa la skill `retomar`).
 2. **Durante:** cuando decida, corrija o rechace algo, anótalo enseguida en `memoria/aprendizajes.md` o en `memoria/decisiones.md`.

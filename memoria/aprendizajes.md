@@ -37,6 +37,19 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | Quiere que se **aplique lo conversado** en chats anteriores, con memoria entre sesiones. | Pidió ECC y memoria explícitamente | alta | 2026-11-28 |
 | Le importa **no gastar tokens ni créditos** de más. | "no me gastes los tokens al revisar cada cosa" | alta | 2026-11-28 |
 | No conoce bien GitHub (no sabía de los PR): explicarle cada paso de forma simple. | "eso no lo sabía" | alta | 2026-11-28 |
+| Siente que en ventas y marketing **siempre empezamos de cero** y que los videos no han tenido foco, estrategia ni objetivo. Quiere ver avance con una estrategia clara. | Chat "Saludo Cariñoso" | alta | 2026-11-27 |
+| Voz en WhatsApp: **directa, cotidiana, con emojis, cero frases weonas, pocas preguntas y sin menús numerados**. "No hay nada más callejero que lo directo." | Chat "Saludo Cariñoso" | alta | 2026-11-27 |
+| Rájate es un **lujo accesible**: exclusivo, pero se compra trabajando. Que el de abajo lo pueda comprar y que el de arriba también lo quiera. "No le podemos bajar el pelo." | Chat "Saludo Cariñoso" | alta | 2026-11-27 |
+| **Las preguntas de venta tienen que dirigir la respuesta:** cerradas, con las opciones dentro ("¿solo adultos o con niños?"). No preguntas abiertas que dejen al cliente pensando. | "la pregunta tiene que dirigir la respuesta" | alta | 2026-11-28 |
+| Los montos y productos que da al hablar son **ejemplos para explicar la idea**, no decisiones (ej.: "10 lucas más", "pizza completo"). No tomarlos como fijos. | "No lo tomes como que lo vamos a hacer así" | alta | 2026-11-28 |
+| Primero se **definen los productos**; los combos salen solos de los gramajes y proporciones por persona. | Dicho directo | alta | 2026-11-28 |
+| Quiere una **base de datos de clientes** amarrada al número de WhatsApp (conocer al cliente). | Dicho directo | alta | 2026-11-28 |
+| La trazabilidad incluye **las verduras** (dónde se compra la lechuga, la rúcula, la cebolla), no solo la carne. | Dicho directo | alta | 2026-11-28 |
+| **El brisket es el sabor de Rájate** y la base de toda la línea. No dejarlo fuera por costo o tiempo: resolver el riesgo, no sacar el producto. | "el brisket es fundamental… es el sabor" | alta | 2026-11-28 |
+| **Rájate tiene que guiar al cliente:** la gente nueva compra con desconfianza. Probar en pequeño (mini) antes de comprar grande. | "las personas nos van a comprar por desconfianza" | alta | 2026-11-28 |
+| Antes de dejar fuera un producto clásico (alitas, brisket), **preguntar**: para él son pilares de la carta. | Corrigió dos veces el plan | alta | 2026-11-28 |
+| **Se dispersa con ideas nuevas y lo sabe:** pidió que lo pare en seco y que se trabaje solo el Plan de Apertura hasta definirlo. | "te prohíbo que avancemos" | alta | 2026-11-28 |
+| Al hablar usa **ejemplos** de montos o productos para explicar; no son decisiones. | Lo aclaró varias veces | alta | 2026-11-28 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Su vocabulario
