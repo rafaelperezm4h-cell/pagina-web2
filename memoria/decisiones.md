@@ -5,6 +5,8 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 ## 2026-11-28 (plan de apertura)
 - Rafa decide **cortar el soñar y enfocarse en la apertura del local**. Kimchi, Fusión K, Línea Mar, sushi, mariscos y tortas pasan al **Rájate Lab** (mes 2 en adelante).
 - Fijos confirmados por Rafa: **brisket, pollo, costillas BBQ ahumadas con glaseados y papas fritas**. **El brisket es el sabor central:** va en hamburguesas, pizzas, sándwiches y papas, y abastece a toda la línea (Rafa, 28-11). Falta elegir 3 hamburguesas, 3 sándwiches, pizzas, salsas y bebidas (propuesta en el doc).
+- **Caja Atrévete** (todo en mini: mini burgers, mini sándwiches, alitas, mini papas, salsas) como producto de entrada para que nos conozcan: $3.000 / $5.000 / $10.000 (ejemplos, a costear). Se vende fuerte en preapertura y apertura.
+- Presentación: [Plan de Apertura Rájate (láminas)](https://claude.ai/artifact/7JK86CxDMErAfAmcMbVGaJ), 14 láminas, fotos de referencia de Unsplash, sin logo.
 - **Alitas en la apertura** (tutitos y alitas): dos versiones, **ahumadas** (baño de humo) y **fritas** (cocidas y fritas, sin humo), ambas envueltas en salsa.
 - **4 hamburguesas:** 3 de vacuno + **La Crispy de pollo apanado frito**. Los agregados y combinaciones se definen después.
 - **Preapertura con degustación en mini** (mini burgers, mini sándwiches, mini papas, alitas, salsas y dips): Rájate guía al cliente, que compra con desconfianza. La caja "Atrévete" para vender queda para después de la apertura.
