@@ -21,6 +21,7 @@ Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle viv
 - `memoria/aprendizajes.md`: preferencias aprendidas, con evidencia y nivel de confianza.
 - `memoria/marca.md`: qué es Rájate (productos, voz, canales, qué NO es). Resumen de su Guía Maestra.
 - `memoria/marketing-y-video.md`: estrategia de contenido, reglas de grabación y psicología de compra.
+- `memoria/ciencia-de-la-venta.md`: psicología y neurociencia de la venta (Schwartz, Kahneman, Cialdini, Sharp y otros) aplicadas a Rájate. Léelo antes de escribir anuncios o textos de venta.
 - `memoria/fuentes.md`: índice de sus 35 documentos en Claude, para leer solo el que haga falta.
 - `memoria/decisiones.md`: registro de decisiones con fecha.
 - `memoria/sesiones/`: un resumen por sesión, para retomar sin releer todo.

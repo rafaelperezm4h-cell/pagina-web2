@@ -74,4 +74,4 @@ La IA **envuelve** el producto real, nunca lo reemplaza: títulos, ángulos de a
 - **Juego "Memoria Relámpago":** 15 cartas; premios en compras sobre $10.000 (gratis / 50 % / 6 % / 3 %). https://claude.ai/artifact/B9PmpwPUQFNhQ1gYdakk7A
 
 ## Libros de marketing, neurociencia y psicología de venta
-**Pendiente.** Rafa compartió videos con libros en otros chats, pero ese contenido no está en ningún doc. Cuando lo vuelva a mandar, resume aquí cada libro: idea central, cómo se aplica a Rájate y un ejemplo.
+Están en `ciencia-de-la-venta.md`: Schwartz, Kahneman, Cialdini, Sharp, Ariely, Berger y neuromarketing, cada uno aplicado a Rájate.

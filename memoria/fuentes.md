@@ -43,5 +43,5 @@
 - [Negocio de miel en el Biobío](https://claude.ai/artifact/BvPfSVRuX7THyfoaDsbFt8)
 - [Bot de trading cripto](https://claude.ai/artifact/VWHSJxhGcqhtcCGygm5dWF)
 
-## Lo que no está en ningún doc
-- Los videos y libros de marketing, neurociencia y psicología de venta que Rafa compartió en chats. Hay que pedírselos de nuevo y resumirlos en `marketing-y-video.md`.
+## Libros
+- Resumidos en `ciencia-de-la-venta.md`. Rafa los manda como capturas de reels; cada libro nuevo se agrega ahí.
