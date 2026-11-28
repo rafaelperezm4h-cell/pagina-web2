@@ -51,6 +51,8 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | **Se dispersa con ideas nuevas y lo sabe:** pidió que lo pare en seco y que se trabaje solo el Plan de Apertura hasta definirlo. | "te prohíbo que avancemos" | alta | 2026-11-28 |
 | Al hablar usa **ejemplos** de montos o productos para explicar; no son decisiones. | Lo aclaró varias veces | alta | 2026-11-28 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
+| Desde el celular **no puede aprobar** cambios de red del entorno (le pide computador). Para webs bloqueadas: buscar por otra vía o pedir capturas. | "solo puedo probarla en una computadora" | alta | 2026-11-28 |
+| Le gusta como referencia **Hey Grill Hey** (kit "Wing Night"): vender una experiencia en caja, guiada por el dueño, para la línea BBQ. Ver `memoria/analisis/2026-11-28_referencia-kit-alitas-heygrillhey.md`. | Mandó el enlace | alta | 2026-11-28 |
 
 ## Su vocabulario
 - "¿cachai?" = ¿me entiendes?
