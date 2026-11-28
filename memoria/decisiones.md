@@ -2,6 +2,11 @@
 
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
+## 2026-11-28 (plan de apertura)
+- Rafa decide **cortar el soñar y enfocarse en la apertura del local**. Kimchi, Fusión K, Línea Mar, sushi, mariscos y tortas pasan al **Rájate Lab** (mes 2 en adelante).
+- Fijos confirmados por Rafa: **pollo, costillas BBQ ahumadas con glaseados y papas fritas**. Falta elegir 3 hamburguesas, 3 sándwiches, pizzas, salsas y bebidas (propuesta en el doc).
+- Doc: [Plan de Apertura Rájate](https://claude.ai/artifact/57c5tBNXC26k26oLtSbb3J) (carta, combos, venta, marketing, preapertura, apertura y métricas). Es una propuesta; Rafa debe confirmar.
+
 ## 2026-11-27 (chat "Saludo Cariñoso", revisado el 28-11)
 - **Venta guiada por WhatsApp:** "¿Para quién te querís rajar?", 2 preguntas en un solo mensaje, 2 propuestas (con picante y sin) y 1 sola oferta al final. Sin menús numerados, con emojis y directo.
 - **Combos fijos detrás del flujo** (no personalizados), para no colapsar la cocina.
