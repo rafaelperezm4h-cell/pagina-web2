@@ -45,6 +45,7 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | Primero se **definen los productos**; los combos salen solos de los gramajes y proporciones por persona. | Dicho directo | alta | 2026-11-28 |
 | Quiere una **base de datos de clientes** amarrada al número de WhatsApp (conocer al cliente). | Dicho directo | alta | 2026-11-28 |
 | La trazabilidad incluye **las verduras** (dónde se compra la lechuga, la rúcula, la cebolla), no solo la carne. | Dicho directo | alta | 2026-11-28 |
+| **El brisket es el sabor de Rájate** y la base de toda la línea. No dejarlo fuera por costo o tiempo: resolver el riesgo, no sacar el producto. | "el brisket es fundamental… es el sabor" | alta | 2026-11-28 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Su vocabulario
