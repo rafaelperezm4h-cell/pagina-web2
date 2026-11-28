@@ -18,7 +18,7 @@
 - **Decidido por Rafa:**
   - el **logo de bloques vertical se queda** y la mano 🤙 también;
   - **"Atrévete, rájate y disfruta" está vigente**.
-- Falta un **diseñador de logos** que arme el sistema logo + mano. Ofrecerle un brief para el diseñador.
+- Falta un **diseñador de logos** que arme el sistema logo + mano. Brief hecho: https://claude.ai/artifact/8bitEXGBV7RnFdyBqCxXDt. Siguiente: que lo mande a diseñadores y compare propuestas.
 - Pendientes las "3 preguntas" del reel de Schwartz (que mande el texto o el audio).
 - Pendiente su opinión del proyecto en Lovable.
 - Pendientes las decisiones de la sección 11 del informe de segmentación (presupuesto, avatares, precios, local).
