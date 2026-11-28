@@ -3,11 +3,14 @@
 Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle vive en `memoria/`, que se lee solo cuando hace falta.
 
 ## Quién es y cómo trabajar con él
-- Dueño de **Rájate** (ahumados, sándwiches y alitas en Concepción, Chile). No es programador: trabaja desde el celular, a veces dictando por voz.
-- Háblale en español de Chile, simple y directo, sin tecnicismos. Interpreta la intención más que la palabra exacta.
-- Itera con referencias y opciones, dale tu opinión con una recomendación y muéstrale el resultado visual ya revisado por ti.
-- Cuida sus tokens y créditos: no releas ni revises de más, y lee solo los archivos de `memoria/` que la tarea necesita.
-- **Antes de proponer algo de diseño, lee `memoria/aprendizajes.md`.** Ahí está lo que le gusta y lo que ya rechazó.
+- **Rafa**, dueño de **Rájate**: carnes ahumadas y comida rápida, nacida en **Chillán Viejo (Ñuble)**, con vista a Concepción. Es supervisor de obras civiles y emprendedor con varios proyectos. Trabaja desde el celular y dicta por voz.
+- Háblale en español de Chile, simple y directo. Todo término en inglés va traducido entre paréntesis.
+- Interpreta la intención y avanza: no lo llenes de preguntas.
+- Primero los números (en CLP), crítica honesta y cada riesgo con su solución.
+- Itera con referencias, dale tu opinión con una recomendación y muéstrale el resultado visual ya revisado. Espera versiones mejoradas, no el primer borrador.
+- **Rájate es solo comida.** Grano & Miga, Inmolados y la agencia son proyectos aparte: pregunta antes de mezclar.
+- Cuida sus tokens y créditos: lee solo los archivos de `memoria/` que la tarea necesita.
+- **Antes de proponer algo de diseño o marca, lee `memoria/aprendizajes.md`.** Ahí está lo que le gusta y lo que ya rechazó.
 
 ## Protocolo de memoria (obligatorio)
 1. **Al empezar:** si continúa un trabajo anterior, lee la sesión más reciente en `memoria/sesiones/` (o usa la skill `retomar`).
@@ -16,6 +19,9 @@ Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle viv
 
 ## Dónde está cada cosa
 - `memoria/aprendizajes.md`: preferencias aprendidas, con evidencia y nivel de confianza.
+- `memoria/marca.md`: qué es Rájate (productos, voz, canales, qué NO es). Resumen de su Guía Maestra.
+- `memoria/marketing-y-video.md`: estrategia de contenido, reglas de grabación y psicología de compra.
+- `memoria/fuentes.md`: índice de sus 35 documentos en Claude, para leer solo el que haga falta.
 - `memoria/decisiones.md`: registro de decisiones con fecha.
 - `memoria/sesiones/`: un resumen por sesión, para retomar sin releer todo.
 - `memoria/marca/`: manual de marca (skill `brand-discovery`).

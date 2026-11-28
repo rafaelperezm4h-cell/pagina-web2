@@ -3,6 +3,9 @@
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
 ## 2026-11-28
+- Se sumaron a la memoria su Guía Maestra (`marca.md`), su manual audiovisual y el análisis de la web (`marketing-y-video.md`), más un índice de sus 35 documentos (`fuentes.md`).
+- Corrección: Rájate es de **Chillán Viejo**, no de Concepción. El lema "Atrévete, rájate y disfruta" está jubilado; `index.html` aún lo usa y hay que cambiarlo.
+- Los libros de marketing, neurociencia y psicología de venta no están en ningún doc: pedirle los videos de nuevo.
 - Se crea la memoria del proyecto en el repo (`CLAUDE.md` + `memoria/`) para que funcione en las sesiones en la nube desde el celular.
 - ECC completo (plugin `ecc@ecc`) no se activa en la nube, porque lo que aprende se borra al cerrar cada sesión. Queda pendiente instalarlo en un computador. Desde ECC se copió solo la skill `brand-discovery`.
 - La memoria entra a `main` mediante PR, y el dueño los aprueba en GitHub.
