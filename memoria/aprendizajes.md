@@ -37,6 +37,9 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | Quiere que se **aplique lo conversado** en chats anteriores, con memoria entre sesiones. | Pidió ECC y memoria explícitamente | alta | 2026-11-28 |
 | Le importa **no gastar tokens ni créditos** de más. | "no me gastes los tokens al revisar cada cosa" | alta | 2026-11-28 |
 | No conoce bien GitHub (no sabía de los PR): explicarle cada paso de forma simple. | "eso no lo sabía" | alta | 2026-11-28 |
+| Siente que en ventas y marketing **siempre empezamos de cero** y que los videos no han tenido foco, estrategia ni objetivo. Quiere ver avance con una estrategia clara. | Chat "Saludo Cariñoso" | alta | 2026-11-27 |
+| Voz en WhatsApp: **directa, cotidiana, con emojis, cero frases weonas, pocas preguntas y sin menús numerados**. "No hay nada más callejero que lo directo." | Chat "Saludo Cariñoso" | alta | 2026-11-27 |
+| Rájate es un **lujo accesible**: exclusivo, pero se compra trabajando. Que el de abajo lo pueda comprar y que el de arriba también lo quiera. "No le podemos bajar el pelo." | Chat "Saludo Cariñoso" | alta | 2026-11-27 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Su vocabulario

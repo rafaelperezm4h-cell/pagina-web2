@@ -2,6 +2,12 @@
 
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
+## 2026-11-27 (chat "Saludo Cariñoso", revisado el 28-11)
+- **Venta guiada por WhatsApp:** "¿Para quién te querís rajar?", 2 preguntas en un solo mensaje, 2 propuestas (con picante y sin) y 1 sola oferta al final. Sin menús numerados, con emojis y directo.
+- **Combos fijos detrás del flujo** (no personalizados), para no colapsar la cocina.
+- **Honestidad y trazabilidad:** no vender como wagyu lo que no es; mostrar el origen de la carne. Wagyu y Angus solo a pedido.
+- Análisis y riesgos: `analisis/2026-11-28_venta-guiada-whatsapp.md`.
+
 ## 2026-11-28 (corrección de Rafa)
 - **"Atrévete, rájate y disfruta" sigue vigente.** Se anula lo dicho antes sobre que estaba jubilado.
 - **Logo de bloques vertical: se queda.** La mano 🤙 también. Falta un diseñador que los haga funcionar juntos.
