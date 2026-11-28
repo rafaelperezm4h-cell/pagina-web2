@@ -5,6 +5,7 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 ## 2026-11-28 (corrección de Rafa)
 - **"Atrévete, rájate y disfruta" sigue vigente.** Se anula lo dicho antes sobre que estaba jubilado.
 - **Logo de bloques vertical: se queda.** La mano 🤙 también. Falta un diseñador que los haga funcionar juntos.
+- Brief para el diseñador listo: https://claude.ai/artifact/8bitEXGBV7RnFdyBqCxXDt. Rafa debe completar el presupuesto y las rondas de corrección.
 
 ## 2026-11-28
 - Se sumaron a la memoria su Guía Maestra (`marca.md`), su manual audiovisual y el análisis de la web (`marketing-y-video.md`), más un índice de sus 35 documentos (`fuentes.md`).

@@ -20,6 +20,7 @@
 | [Tienda en línea (página)](https://claude.ai/artifact/7bgnGaNkiYXHibAELQquEV) | Prototipo anterior de tienda |
 
 ## Diseño Rájate
+- **[Brief de diseño — Sistema de marca Rájate](https://claude.ai/artifact/8bitEXGBV7RnFdyBqCxXDt)** (2026-11-28): encargo para el diseñador de logos (logo de bloques + mano, entregables, requisitos y plazos).
 - [Propuestas de logo](https://claude.ai/artifact/9HqoMkscgLZnpvkAgRPRa5)
 - [Afiche con la manito](https://claude.ai/artifact/T8yByY8tkFeVPQsAVoJZ1F)
 - [Afiches de series](https://claude.ai/artifact/6bJQdERZq8kTyqTew2Y5FZ)
