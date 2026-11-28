@@ -1,0 +1,37 @@
+# Aprendizajes
+
+Lo que Claude ha aprendido del dueño. Cada aprendizaje tiene evidencia (lo que dijo o hizo) y un nivel de confianza:
+- **alta:** lo dijo directo o lo repitió.
+- **media:** se deduce de una reacción.
+- **baja:** suposición por confirmar.
+
+Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la fecha.
+
+## Diseño y marca
+| Aprendizaje | Evidencia | Confianza | Fecha |
+|---|---|---|---|
+| La **mano 🤙** (guante blanco de caricatura con contorno negro) es el símbolo de Rájate; tiene que reconocerse sola, sin logo. | "la mano tiene que poder representar a rájate" | alta | 2026-11-22 |
+| La mano **sale rompiendo** desde adentro (de la caja o del fondo de la web) y hace un movimiento corto de muñeca con los dedos extendidos. | "que rompa la caja… y aparezca la mano"; "llega rajándose" | alta | 2026-11-22 |
+| Quiere algo **premium, único y que intrigue**: "que te haga creer, pero no te deje la certeza". | Dicho directo | alta | 2026-11-22 |
+| Quiere **muchas capas** (profundidad, texturas, parallax), no fondos planos. | "Pudiste haber creado una cantidad de capas" | alta | 2026-11-22 |
+| Los colores deben salir de los productos (carne, verduras, pan, café), **sin quedar como bandera**. | Dicho directo | alta | 2026-11-22 |
+| Rechaza el look **genérico de IA**: amarillo/naranjo/negro de alto contraste. | "parece una página cualquiera creada por IA" | alta | 2026-11-22 |
+| Rechaza fondos **negros, blancos, grises o metálicos** por genéricos, aunque el negro le gusta. | "el fondo negro es como tan genérico" | alta | 2026-11-22 |
+| Rechaza el amarillo y el naranjo **de comida rápida**: ya son de las papas fritas y las hamburguesas. | Comparó con locales de un centro comercial | alta | 2026-11-22 |
+| No le gustó la **paleta terrosa y apagada** (corteza, rosado carne, miga). Probablemente prefiere tonos más ricos y apetitosos. | "No, los colores no me gustaron" | media | 2026-11-22 |
+| Prefiere **minimalismo con toques futuristas** y tonos bajados. | Lo pidió para la primera versión de la web | media (después pidió más capas y textura) | 2026-11-22 |
+
+## Forma de trabajar
+| Aprendizaje | Evidencia | Confianza | Fecha |
+|---|---|---|---|
+| Quiere **iterar** con referencias antes de fijar algo. | "no tomarla inmediatamente como algo establecido, sino iterar" | alta | 2026-11-22 |
+| Quiere que se **aplique lo conversado** en chats anteriores, con memoria entre sesiones. | Pidió ECC y memoria explícitamente | alta | 2026-11-28 |
+| Le importa **no gastar tokens ni créditos** de más. | "no me gastes los tokens al revisar cada cosa" | alta | 2026-11-28 |
+| No conoce bien GitHub (no sabía de los PR): explicarle cada paso de forma simple. | "eso no lo sabía" | alta | 2026-11-28 |
+| Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
+
+## Su vocabulario
+- "¿cachai?" = ¿me entiendes?
+- "rajarse" = invitar o pagarle a todos; también romper o abrir.
+- "premium que no sea lógico" = sofisticado y sorprendente, no predecible.
+- "cuadernos" = se refiere a guardar notas o contexto (por ejemplo, en NotebookLM).

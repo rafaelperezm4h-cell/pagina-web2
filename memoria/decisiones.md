@@ -1,0 +1,16 @@
+# Decisiones
+
+Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
+
+## 2026-11-28
+- Se crea la memoria del proyecto en el repo (`CLAUDE.md` + `memoria/`) para que funcione en las sesiones en la nube desde el celular.
+- ECC completo (plugin `ecc@ecc`) no se activa en la nube, porque lo que aprende se borra al cerrar cada sesión. Queda pendiente instalarlo en un computador. Desde ECC se copió solo la skill `brand-discovery`.
+- La memoria entra a `main` mediante PR, y el dueño los aprueba en GitHub.
+
+## 2026-11-22
+- Proyecto en Lovable "Rájate Concepción": landing con capas, colores de comida y la mano rompiendo el fondo. https://lovable.dev/projects/37e107ff-78a5-406a-8ee4-451cef6f5ca3 (pendiente de revisión; tiene textos inventados).
+- Paleta "El corte" (corteza/anillo/miga): **rechazada**. https://claude.ai/artifact/SbBm4HezWL7DsbcRwvkYWX
+- Caja: la mano rompe la caja desde adentro (golpe → grietas → revienta → aparece). https://claude.ai/artifact/Vua5o3DojYjJjCqeHagagG (v2; la v1 tiene 3 composiciones anteriores).
+- Mascota: 5 estilos explorados (guante, sticker, con cara, línea, neón). https://claude.ai/artifact/14Num6jRMdtEW94rUnpyAc
+- Web rediseñada a minimalista-futurista oscura. Superada después por la idea de capas y colores de comida.
+- Fotos de productos en `img/productos/` con nombres fijos.
