@@ -1,0 +1,346 @@
+<title>Nadie necesitaba pintarse las uñas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: una sola columna de lectura (clase de 30 min) con bloques por minuto; cada caso es una ficha con la misma estructura. */
+:root{
+  --bg:#ECEEE9; --surface:#F8F9F6; --ink:#1F1B1E; --muted:#5C5956; --line:#D3D6CE;
+  --bark:#7C2618; --bark-soft:#F1DED8; --leaf:#3E6A39; --leaf-soft:#DCE8D6;
+  --display:"Archivo Black","Arial Black",Impact,sans-serif;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#211C21; --surface:#2B252A; --ink:#EFEAE4; --muted:#B0A8A2; --line:#40373E;
+  --bark:#E5826C; --bark-soft:#3D2722; --leaf:#93C384; --leaf-soft:#25331F; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#211C21; --surface:#2B252A; --ink:#EFEAE4; --muted:#B0A8A2; --line:#40373E;
+  --bark:#E5826C; --bark-soft:#3D2722; --leaf:#93C384; --leaf-soft:#25331F; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 4rem}
+.wrap{max-width:44rem;margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.3rem,8vw,3.6rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,5vw,2.1rem)}
+h3{font-size:1.3rem}
+p{margin:0}
+a{color:var(--bark)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.mono{font-family:var(--mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+
+header.hero{padding-block:3rem 2rem;display:grid;gap:1.1rem;border-bottom:1px solid var(--line)}
+.hero .kicker{color:var(--bark)}
+.hero .lead{font-size:1.2rem;max-width:36rem}
+.timeline{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.timeline a{font-family:var(--mono);font-size:.78rem;text-decoration:none;color:var(--ink);background:var(--surface);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem}
+.timeline a b{color:var(--bark);font-weight:500}
+
+section.block{padding-block:2.6rem 0;display:grid;gap:1.1rem}
+.block-head{display:grid;gap:.35rem}
+.block-head .mono{color:var(--bark)}
+.prose{display:grid;gap:.9rem;max-width:40rem}
+
+.big-idea{background:var(--bark);color:var(--bg);padding:1.3rem 1.3rem;border-radius:4px;display:grid;gap:.5rem}
+.big-idea p{font-size:1.2rem;font-weight:700;line-height:1.4}
+.big-idea .mono{opacity:.8}
+
+.triad{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.7rem}
+.triad div{border-top:3px solid var(--leaf);padding-top:.6rem;display:grid;gap:.2rem}
+.triad b{font-family:var(--display);font-weight:400;font-size:1.05rem}
+.triad span{color:var(--muted);font-size:.95rem}
+
+.case{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1.2rem;display:grid;gap:.85rem}
+.case-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.4rem}
+.case-top .mono{color:var(--muted)}
+.stat{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem;border-left:3px solid var(--bark);padding-left:.8rem}
+.stat strong{font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--bark);font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:.95rem}
+.rows{display:grid;gap:.55rem}
+.row{display:grid;grid-template-columns:6.5rem 1fr;gap:.6rem}
+.row > span:first-child{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:.25rem}
+.row > *{min-width:0}
+.row.rajate{background:var(--leaf-soft);margin-inline:-.5rem;padding:.55rem .5rem;border-radius:3px}
+.row.rajate > span:first-child{color:var(--leaf)}
+.row.dark > span:first-child{color:var(--bark)}
+@media (max-width:30rem){.row{grid-template-columns:1fr;gap:.1rem}}
+
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:4px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.95rem}
+th,td{text-align:left;padding:.65rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+tr:last-child td{border-bottom:0}
+td b{font-family:var(--display);font-weight:400}
+
+.line-test{border:2px solid var(--leaf);border-radius:4px;padding:1.1rem;display:grid;gap:.5rem;background:var(--leaf-soft)}
+.line-test p.q{font-size:1.15rem;font-weight:700}
+
+.quiz{display:grid;gap:.7rem}
+.qitem{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1rem;display:grid;gap:.6rem}
+.qbtns{display:flex;flex-wrap:wrap;gap:.5rem}
+.qbtns button{font:inherit;font-size:.95rem;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:.4rem .9rem}
+.qbtns button[aria-pressed="true"]{border-color:var(--ink);font-weight:700}
+.qans{font-size:.97rem;border-left:3px solid var(--leaf);padding-left:.7rem}
+.qans.bad{border-left-color:var(--bark)}
+
+.plan{display:grid;gap:.7rem}
+.plan-item{display:grid;grid-template-columns:2.2rem 1fr;gap:.7rem;align-items:start}
+.plan-item .n{font-family:var(--display);font-size:1.3rem;color:var(--leaf);line-height:1.2}
+.plan-item > div{display:grid;gap:.2rem;min-width:0}
+.plan-item b{font-size:1.05rem}
+.plan-item .measure{font-size:.92rem;color:var(--muted)}
+
+.risks{display:grid;gap:.6rem}
+.risk{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:.9rem}
+.risk > div{min-width:0}
+.risk .mono{display:block;margin-bottom:.2rem}
+.risk .r .mono{color:var(--bark)} .risk .s .mono{color:var(--leaf)}
+@media (max-width:30rem){.risk{grid-template-columns:1fr}}
+
+.homework{background:var(--ink);color:var(--bg);border-radius:4px;padding:1.3rem;display:grid;gap:.7rem}
+.homework ol{margin:0;padding-left:1.3rem;display:grid;gap:.45rem}
+.homework .mono{color:var(--bg);opacity:.75}
+
+footer{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--line);display:grid;gap:.6rem;font-size:.9rem;color:var(--muted)}
+footer ul{margin:0;padding-left:1.1rem;display:grid;gap:.25rem}
+footer a{color:var(--muted)}
+.note{font-size:.9rem;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <span class="mono kicker">Clase 01 · Marketing desde Rájate · 30 minutos</span>
+  <h1>Nadie necesitaba pintarse las uñas</h1>
+  <p class="lead">Siete historias reales de productos que no eran necesidad y el marketing los volvió costumbre. Al final, qué nos sirve de eso para la apertura de Rájate y dónde está la línea entre influir y manipular.</p>
+  <nav class="timeline" aria-label="Partes de la clase">
+    <a href="#idea"><b>0–5′</b> La gran idea</a>
+    <a href="#casos"><b>5–17′</b> 7 historias</a>
+    <a href="#palancas"><b>17–22′</b> El patrón</a>
+    <a href="#linea"><b>22–25′</b> La línea ética</a>
+    <a href="#rajate"><b>25–30′</b> Bajado a Rájate</a>
+  </nav>
+</header>
+
+<section class="block" id="idea">
+  <div class="block-head"><span class="mono">Minuto 0 a 5</span><h2>La gran idea</h2></div>
+  <div class="prose">
+    <p>Se dice que el marketing "crea necesidades". Es verdad a medias. Lo que muestran todos los casos de esta clase es otra cosa:</p>
+  </div>
+  <div class="big-idea">
+    <span class="mono">Eugene Schwartz, 1966</span>
+    <p>El marketing no inventa el deseo. El deseo ya está en la gente. Lo que inventa es el objeto, el momento y la regla para satisfacerlo.</p>
+  </div>
+  <div class="prose">
+    <p>Los deseos de fondo son pocos y no cambian: que me acepten, que me quieran, verme bien ante los demás, darme un gusto, no quedar fuera, sentirme parte de algo. Nadie quería esmalte de uñas. Las mujeres de los años 20 querían verse modernas y elegantes. Cutex les dijo que eso se notaba en las manos.</p>
+    <p>Fíjate en estas tres piezas, porque se repiten en todas las historias:</p>
+  </div>
+  <div class="triad">
+    <div><b>Un nombre</b><span>Le pones nombre a un problema o a un deseo, y la gente empieza a verlo.</span></div>
+    <div><b>Una ocasión</b><span>Lo amarras a un momento que se repite: Navidad, el matrimonio, el desayuno.</span></div>
+    <div><b>Una regla social</b><span>"Así se hace", "esto es lo normal", "esto dice quién eres".</span></div>
+  </div>
+</section>
+
+<section class="block" id="casos">
+  <div class="block-head"><span class="mono">Minuto 5 a 17 · cerca de 1,5 minutos por historia</span><h2>Siete historias reales</h2></div>
+  <p class="prose">Cada una trae qué hicieron, el número que lo prueba, la palanca psicológica que usaron y qué nos deja a nosotros.</p>
+
+  <article class="case">
+    <div class="case-top"><h3>1. Cutex y Revlon: las uñas</h3><span class="mono">EE.UU. · 1911–1952</span></div>
+    <div class="stat"><strong>N.º 1</strong><span>en ventas de esmalte en EE.UU. hacia 1930, partiendo de un removedor de cutícula</span></div>
+    <div class="rows">
+      <div class="row"><span>Qué hicieron</span><p>Cutex partió en 1911 vendiendo un líquido para cutículas. Desde 1916 contrató a una gran agencia (J. Walter Thompson) y por décadas publicó avisos que enseñaban que las manos se miran y se juzgan. Sumó el esmalte y en los 20 ya era su producto estrella. En 1932 llegó Revlon con un esmalte cremoso y opaco, de muchos colores, y en los 50 lanzó "Fire and Ice": labios y uñas del mismo tono, con un test para saber si tú eras "de esa clase de mujer".</p></div>
+      <div class="row"><span>La palanca</span><p>La mirada de los demás (las manos como señal de clase) y la moda: colores nuevos cada temporada, así el que tienes queda viejo y vuelves a comprar.</p></div>
+      <div class="row rajate"><span>Para Rájate</span><p>Las ediciones limitadas por temporada no son un capricho: son la forma en que el esmalte se volvió compra repetida. Una salsa o una hamburguesa que dura un mes y se va hace lo mismo.</p></div>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>2. Listerine: inventar la "halitosis"</h3><span class="mono">EE.UU. · años 20</span></div>
+    <div class="stat"><strong>×40</strong><span>ventas de unos US$100.000 (1921) a más de US$4 millones (1927), según fuentes secundarias</span></div>
+    <div class="rows">
+      <div class="row"><span>Qué hicieron</span><p>Listerine era un antiséptico de uso general que se vendía poco. Sacaron de un diccionario médico una palabra casi desconocida, "halitosis", y la pusieron en avisos: la novia que nunca se casa ("siempre dama de honor, nunca novia") porque tiene mal aliento y nadie se lo dice.</p></div>
+      <div class="row"><span>La palanca</span><p>Ponerle nombre técnico a un problema (suena serio y real) y el miedo al rechazo. Además medían: probaban avisos con cupones y se quedaban con los que más vendían.</p></div>
+      <div class="row dark"><span>Lado oscuro</span><p>Vender con miedo y vergüenza funciona, pero desgasta a la marca y a la gente. No es nuestro camino.</p></div>
+      <div class="row rajate"><span>Para Rájate</span><p>Nombrar el problema sí sirve, pero uno que sea verdad y sin humillar: "en Chile siempre comemos lo mismo". Ese problema ya lo tiene nombrado nuestra frase: <b>Atrévete</b>.</p></div>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>3. Tocino con huevos: el desayuno</h3><span class="mono">EE.UU. · años 20</span></div>
+    <div class="stat"><strong>4.500</strong><span>médicos que respondieron una encuesta que salió en los diarios</span></div>
+    <div class="rows">
+      <div class="row"><span>Qué hicieron</span><p>Una empresa que vendía tocino (Beech-Nut) contrató a Edward Bernays, el padre de las relaciones públicas. Él no hizo un aviso: hizo que un médico le preguntara a miles de colegas si era mejor un desayuno liviano o contundente. Dijeron contundente, y los diarios titularon que los médicos recomendaban desayunar fuerte. Bernays completó la idea: "tocino con huevos".</p></div>
+      <div class="row"><span>La palanca</span><p>Autoridad (le creemos al que sabe) más noticia en vez de publicidad. La gente desconfía de un aviso, pero cree en un titular.</p></div>
+      <div class="row dark"><span>Lado oscuro</span><p>Los médicos nunca nombraron el tocino. La conclusión la puso él. Es el ejemplo clásico de usar la autoridad de otros para decir algo que no dijeron.</p></div>
+      <div class="row rajate"><span>Para Rájate</span><p>Nuestra autoridad tiene que ser propia y verificable: el oficio, las horas de humo, el termómetro, de dónde viene la carne y la verdura. Mostrar el proceso es la autoridad.</p></div>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>4. De Beers: "un diamante es para siempre"</h3><span class="mono">EE.UU. 1947 · Japón 1967–1981</span></div>
+    <div class="stat"><strong>5 % → 60 %</strong><span>novias japonesas con anillo de diamante, de 1967 a 1981</span></div>
+    <div class="rows">
+      <div class="row"><span>Qué hicieron</span><p>Una piedra que no sirve para nada práctico se amarró al amor eterno con una frase de 1947. Después pusieron la regla de cuánto gastar: "dos sueldos". En Japón, donde no existía la costumbre del anillo, la instalaron en 14 años mostrándolo como señal de vida moderna y occidental.</p></div>
+      <div class="row"><span>La palanca</span><p>Un ritual (comprometerse), un símbolo (el anillo) y una norma que dice cuánto vale el amor. Si no lo haces, quedas mal.</p></div>
+      <div class="row rajate"><span>Para Rájate</span><p>Un producto se vuelve costumbre cuando se pega a un ritual que ya existe. La pregunta es a qué ritual chileno nos pegamos.</p></div>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>5. KFC: la Navidad en Japón</h3><span class="mono">Japón · desde 1974</span></div>
+    <div class="stat"><strong>50 años</strong><span>repitiendo el mismo mensaje: en Navidad se come pollo frito</span></div>
+    <div class="rows">
+      <div class="row"><span>Qué hicieron</span><p>Japón no tenía comida de Navidad. El gerente del primer local tuvo la idea de un "barril de fiesta" navideño, y en 1974 salió la campaña nacional "Kentucky para Navidad". Hoy es tradición: la gente reserva su pedido con semanas de anticipación y hace filas.</p></div>
+      <div class="row"><span>La palanca</span><p>Llenar un vacío: había una fiesta sin comida propia. Y constancia: el publicista que lo estudió dice que funcionó porque el mensaje nunca cambió.</p></div>
+      <div class="row rajate"><span>Para Rájate</span><p>Es el caso más cercano al nuestro, porque es comida y es pollo. La lección: elegir <b>una</b> ocasión y repetir lo mismo por años. Una buena ocasión no se gana con plata, se gana con constancia.</p></div>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>6. Coca-Cola contra Pepsi</h3><span class="mono">1931 · 1975 · 1985 · 2004</span></div>
+    <div class="stat"><strong>79 días</strong><span>duró la "Nueva Coca-Cola" de 1985 antes de que volviera la original</span></div>
+    <div class="rows">
+      <div class="row"><span>Qué pasó</span><p>En 1975 Pepsi hizo el "Desafío Pepsi": pruebas a ciegas en la calle, y mucha gente elegía Pepsi. Coca-Cola se asustó y en 1985 cambió su receta por una más dulce. Hubo furia: la gente sentía que le habían quitado algo suyo. Volvieron a la receta antigua en menos de tres meses. Años antes, desde 1931, Coca-Cola había puesto a su Viejo Pascuero de rojo y blanco en todos sus avisos navideños, y esa imagen quedó en todo el mundo.</p></div>
+      <div class="row"><span>La ciencia</span><p>En 2004 un estudio con resonancia (McClure y otros, revista <i>Neuron</i>, 67 personas) mostró que, a ciegas, el cerebro reacciona según el sabor que prefieres. Pero cuando la persona sabe que toma Coca-Cola, se activan zonas de la memoria y la emoción y la preferencia cambia. La marca Pepsi no produjo ese efecto.</p></div>
+      <div class="row"><span>La palanca</span><p>La marca es memoria. Se toma a Coca-Cola por los recuerdos, la Navidad y la costumbre, no solo por el sabor. Por eso cambiar la receta se sintió como una traición.</p></div>
+      <div class="row rajate"><span>Para Rájate</span><p>El sabor nos trae la primera compra. La memoria nos trae la quinta: la mano 🤙, el ritual, el nombre, siempre iguales. Y cuando algo funciona, no se cambia por moda: el brisket es el sabor.</p></div>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>7. Michelin: neumáticos que venden comida</h3><span class="mono">Francia · desde 1900</span></div>
+    <div class="stat"><strong>Gratis</strong><span>la primera guía Michelin se regalaba</span></div>
+    <div class="rows">
+      <div class="row"><span>Qué hicieron</span><p>Una fábrica de neumáticos quería que la gente manejara más, porque así se gastan más neumáticos. Regaló una guía con mapas, talleres y dónde comer bien. Después vinieron las estrellas, y hoy un restaurante con estrellas Michelin hace viajar a la gente, que es justo lo que querían.</p></div>
+      <div class="row"><span>La palanca</span><p>Dar algo útil primero (reciprocidad) y crear la razón para usar tu producto, en vez de hablar del producto.</p></div>
+      <div class="row rajate"><span>Para Rájate</span><p>Contenido que sirve aunque no compres: cómo cortar un brisket, cómo recalentarlo, qué es el anillo de humo. Te vuelve la autoridad del humo en Concepción, y quien aprende a apreciar el ahumado termina comprándolo.</p></div>
+    </div>
+  </article>
+</section>
+
+<section class="block" id="palancas">
+  <div class="block-head"><span class="mono">Minuto 17 a 22</span><h2>El patrón detrás de todas</h2></div>
+  <p class="prose">Si sacas las marcas y los años, quedan seis palancas. Todas vienen de cómo funciona la mente en grupo: copiamos a otros, decidimos con la emoción primero y nos guiamos por lo que es "normal".</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Palanca</th><th>Por qué funciona en la gente</th><th>Caso</th><th>Rájate (propuesta)</th></tr></thead>
+      <tbody>
+        <tr><td><b>Nombrar</b></td><td>Lo que tiene nombre se vuelve real y se nota</td><td>Halitosis</td><td>"Atrévete": comer siempre lo mismo</td></tr>
+        <tr><td><b>La mirada del otro</b></td><td>Nos importa cómo nos ven; seguimos lo que hace la mayoría</td><td>Uñas, anillo</td><td>Ser "el que llega con la caja" al carrete</td></tr>
+        <tr><td><b>Ritual u ocasión</b></td><td>Lo que se amarra a un momento fijo se repite solo</td><td>KFC, diamante</td><td>Adueñarse de <b>una</b> ocasión semanal</td></tr>
+        <tr><td><b>Autoridad</b></td><td>Le creemos al que sabe</td><td>Tocino, Michelin</td><td>Mostrar el oficio del humo</td></tr>
+        <tr><td><b>Símbolo constante</b></td><td>La memoria se arma con repetición, no con novedad</td><td>Coca-Cola</td><td>La mano 🤙, siempre igual</td></tr>
+        <tr><td><b>Dar primero</b></td><td>Si te regalan algo, quieres devolver</td><td>Michelin</td><td>Caja Atrévete y contenido útil</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="prose">
+    <p><b>Lo que el marketing no puede hacer.</b> Ninguna de estas marcas sobrevivió solo con el aviso. El esmalte tenía que durar, el pollo de KFC tenía que estar rico y Coca-Cola casi se hunde cuando tocó lo que la gente quería. El marketing trae a la persona una vez. La segunda vez la trae el producto.</p>
+  </div>
+</section>
+
+<section class="block" id="linea">
+  <div class="block-head"><span class="mono">Minuto 22 a 25</span><h2>Influir o manipular: dónde está la línea</h2></div>
+  <div class="prose">
+    <p>Las mismas palancas sirven para las dos cosas. En 1929 Bernays convenció a mujeres de fumar en un desfile en Nueva York llamando a los cigarros "antorchas de la libertad". Era una causa real (la igualdad) usada para vender algo que enfermaba. La técnica era brillante y el uso fue dañino.</p>
+  </div>
+  <div class="line-test">
+    <span class="mono">La prueba para cada aviso de Rájate</span>
+    <p class="q">Si el cliente supiera exactamente lo que hice y por qué, ¿se sentiría respetado o engañado?</p>
+    <p>Si se siente respetado, es influencia. Si se siente engañado, es manipulación, y además en Chile el SERNAC multa la publicidad engañosa.</p>
+  </div>
+  <p class="prose">Prueba tú. Toca la opción que creas:</p>
+  <div class="quiz" id="quiz">
+    <div class="qitem" data-ok="i">
+      <p>"Quedan 6 porciones de brisket del lote de hoy", y de verdad quedan 6.</p>
+      <div class="qbtns"><button type="button" data-v="i" aria-pressed="false">Influir</button><button type="button" data-v="m" aria-pressed="false">Manipular</button></div>
+      <p class="qans" hidden>Influir. La escasez es real: el ahumado tarda horas y se acaba. Estás informando.</p>
+    </div>
+    <div class="qitem" data-ok="m">
+      <p>Un contador de "solo quedan 2 horas" que se reinicia cada vez que alguien entra a la web.</p>
+      <div class="qbtns"><button type="button" data-v="i" aria-pressed="false">Influir</button><button type="button" data-v="m" aria-pressed="false">Manipular</button></div>
+      <p class="qans bad" hidden>Manipular. Es urgencia falsa, un "patrón oscuro". El SERNAC lo puede sancionar y el cliente que lo pilla no vuelve.</p>
+    </div>
+    <div class="qitem" data-ok="i">
+      <p>Un video con la cara real de un cliente al abrir la caja, grabado con su permiso.</p>
+      <div class="qbtns"><button type="button" data-v="i" aria-pressed="false">Influir</button><button type="button" data-v="m" aria-pressed="false">Manipular</button></div>
+      <p class="qans" hidden>Influir. Es prueba social real. Es lo mejor que tienes.</p>
+    </div>
+    <div class="qitem" data-ok="m">
+      <p>"¿Te da vergüenza servir lo mismo de siempre? Tus amigos se dan cuenta."</p>
+      <div class="qbtns"><button type="button" data-v="i" aria-pressed="false">Influir</button><button type="button" data-v="m" aria-pressed="false">Manipular</button></div>
+      <p class="qans bad" hidden>Manipular, o casi. Es el camino de Listerine: vender con vergüenza. Rájate invita a atreverse, no humilla al que no se atreve.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="rajate">
+  <div class="block-head"><span class="mono">Minuto 25 a 30 · aplicado al Plan de Apertura</span><h2>Bajado a Rájate</h2></div>
+  <div class="prose">
+    <p>Ya tenemos las piezas en el plan. Lo que enseñan estas historias es cómo ordenarlas. Son propuestas para conversar, no decisiones:</p>
+  </div>
+  <div class="plan">
+    <div class="plan-item"><span class="n">1</span><div><b>Elegir una sola ocasión y repetirla por años.</b><p>Como KFC con la Navidad. Mi recomendación: el viernes, porque se repite 52 veces al año y ya es día de "darse un gusto". Ojo con abrir con cinco ocasiones a la vez: ninguna se pega.</p><p class="measure">Cómo medirlo: pedidos del viernes contra el resto de la semana, mes a mes. El pollo hoy vende 10 a 20 diarios a $20.000; esa es la base para comparar.</p></div></div>
+    <div class="plan-item"><span class="n">2</span><div><b>Un problema con nombre: "Atrévete".</b><p>El problema que atacamos es comer siempre lo mismo (italiano, churrasco, chacarero, completo). El nombre ya existe, solo hay que repetirlo igual en todo.</p><p class="measure">Cómo medirlo: cuántos clientes nuevos dicen "quería probar algo distinto" cuando preguntamos cómo llegaron.</p></div></div>
+    <div class="plan-item"><span class="n">3</span><div><b>Dar primero con la Caja Atrévete.</b><p>Es nuestra "guía Michelin": la prueba barata baja la desconfianza de quien no conoce el ahumado.</p><p class="measure">Cómo medirlo: de cada 10 que compran la mini, cuántos vuelven a pedir algo grande en 30 días. Lo anotamos en la base de datos de WhatsApp.</p></div></div>
+    <div class="plan-item"><span class="n">4</span><div><b>Autoridad propia: mostrar el humo.</b><p>El proceso real, a cámara, con Rafa o con tu hermano. Nada de prestar autoridad ajena como Bernays.</p><p class="measure">Cómo medirlo: guardados y compartidos de los videos de proceso contra los de producto solo.</p></div></div>
+    <div class="plan-item"><span class="n">5</span><div><b>Un símbolo que no cambia: la mano 🤙.</b><p>Lo que Coca-Cola hizo con su Viejo Pascuero. Igual en la caja, el local, los reels y WhatsApp, desde el día uno.</p><p class="measure">Cómo medirlo: en 3 meses, preguntar a clientes si reconocen la mano sin el nombre.</p></div></div>
+  </div>
+
+  <h3>Riesgos y cómo resolverlos</h3>
+  <div class="risks">
+    <div class="risk"><div class="r"><span class="mono">Riesgo</span>Copiar campañas de marcas millonarias sin tener su presupuesto.</div><div class="s"><span class="mono">Solución</span>Copiar la palanca, no el tamaño. KFC y el diamante ganaron con constancia. La constancia es gratis.</div></div>
+    <div class="risk"><div class="r"><span class="mono">Riesgo</span>Que el marketing prometa más de lo que entrega el local en la apertura.</div><div class="s"><span class="mono">Solución</span>No anunciar fuerte hasta que el brisket y los tiempos de entrega salgan parejos. El aviso trae la primera vez; el producto trae la segunda.</div></div>
+    <div class="risk"><div class="r"><span class="mono">Riesgo</span>Cruzar la línea con urgencia o escasez inventada.</div><div class="s"><span class="mono">Solución</span>Usar la prueba de "¿respetado o engañado?" antes de publicar. Lotes y números siempre reales.</div></div>
+    <div class="risk"><div class="r"><span class="mono">Riesgo</span>Que esto abra diez ideas nuevas y nos saque del plan.</div><div class="s"><span class="mono">Solución</span>Todo lo de esta clase se aplica solo a la apertura. Lo que no calce se anota para después.</div></div>
+  </div>
+
+  <div class="homework">
+    <span class="mono">Tarea para la próxima sesión del plan</span>
+    <ol>
+      <li>¿Cuál es la ocasión que Rájate quiere hacer suya: viernes, carrete, partido u otra?</li>
+      <li>¿Qué frase vamos a repetir igual durante un año entero?</li>
+      <li>¿Qué parte del proceso del humo te atreves a mostrar a cámara la primera semana?</li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  <p>Fuentes. Las cifras antiguas, como las de Listerine, vienen de historias de marketing y no de los balances originales, así que tómalas como aproximadas.</p>
+  <ul>
+    <li><a href="https://daily.jstor.org/cutex-hooked-americans-on-manicures" target="_blank" rel="noopener">JSTOR Daily: cómo Cutex enganchó a EE.UU. con la manicure</a></li>
+    <li><a href="https://cosmeticsandskin.com/companies/cutex.php" target="_blank" rel="noopener">Cosmetics and Skin: historia de Cutex y la llegada de Revlon</a></li>
+    <li><a href="https://www.smithsonianmag.com/smart-news/marketing-campaign-invented-halitosis-180954082/" target="_blank" rel="noopener">Smithsonian: la campaña que inventó la halitosis</a></li>
+    <li><a href="https://chibe.upenn.edu/news/the-scientists-who-shape-what-and-how-we-eat/" target="_blank" rel="noopener">Universidad de Pensilvania: Bernays y el desayuno</a></li>
+    <li><a href="https://www.sothebys.com/en/articles/how-de-beers-changed-the-diamond-market-with-one-simple-tagline" target="_blank" rel="noopener">Sotheby's: De Beers y "un diamante es para siempre"</a></li>
+    <li><a href="https://www.aljazeera.com/features/2025/9/14/how-the-diamond-engagement-ring-was-invented-and-sold-around-the-world" target="_blank" rel="noopener">Al Jazeera: cómo se inventó el anillo de compromiso de diamante</a></li>
+    <li><a href="https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960" target="_blank" rel="noopener">Smithsonian: KFC en la Navidad japonesa</a></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2288573" target="_blank" rel="noopener">Estudios de neurociencia sobre las marcas Coca-Cola y Pepsi (McClure 2004 y siguientes)</a></li>
+  </ul>
+  <p class="note">Conecta con lo que ya tenemos en la memoria del proyecto: Schwartz, Kahneman, Cialdini, Sharp y Berger, en <code>memoria/ciencia-de-la-venta.md</code>.</p>
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll('#quiz .qitem').forEach(function(item){
+  var ans=item.querySelector('.qans');
+  item.querySelectorAll('button').forEach(function(b){
+    b.addEventListener('click',function(){
+      item.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      var ok=b.dataset.v===item.dataset.ok;
+      ans.hidden=false;
+      ans.firstChild && (ans.dataset.prefix=1);
+      ans.textContent=(ok?'Bien. ':'Mira de nuevo. ')+ans.dataset.text;
+    });
+  });
+  ans.dataset.text=ans.textContent;
+});
+</script>
