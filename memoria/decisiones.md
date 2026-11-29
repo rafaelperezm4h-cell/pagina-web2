@@ -13,6 +13,7 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 - **Regla:** no se sube nada al repo sin el ok de Rafa.
 
 ## 2026-11-29
+- **Salsa cevichada** para las alitas, "sí o sí" (base lactonesa con limón, ají amarillo, cilantro, ajo y cebolla morada). Las salsas de las alitas son los mismos aderezos.
 - **Pollo:** entero, con **medio pollo** como opción debajo (no como producto aparte).
 - **Aderezos:** el menú tiene un apartado propio; las BBQ de fruta van ahí.
 - **Pizzas:** pepperoni, ahumada, vegetariana y una dulce tipo hawaiana estilo Rájate (propuesta: el cliente arma su trío con 3 de los 4).
