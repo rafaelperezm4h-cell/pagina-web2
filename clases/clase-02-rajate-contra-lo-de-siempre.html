@@ -1,0 +1,304 @@
+<title>Rájate contra lo de siempre</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: una sola columna de lectura (clase de 30 min) con bloques por minuto; cada caso es una ficha con la misma estructura. */
+:root{
+  --bg:#ECEEE9; --surface:#F8F9F6; --ink:#1F1B1E; --muted:#5C5956; --line:#D3D6CE;
+  --bark:#7C2618; --bark-soft:#F1DED8; --leaf:#3E6A39; --leaf-soft:#DCE8D6;
+  --display:"Archivo Black","Arial Black",Impact,sans-serif;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#211C21; --surface:#2B252A; --ink:#EFEAE4; --muted:#B0A8A2; --line:#40373E;
+  --bark:#E5826C; --bark-soft:#3D2722; --leaf:#93C384; --leaf-soft:#25331F; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#211C21; --surface:#2B252A; --ink:#EFEAE4; --muted:#B0A8A2; --line:#40373E;
+  --bark:#E5826C; --bark-soft:#3D2722; --leaf:#93C384; --leaf-soft:#25331F; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 4rem}
+.wrap{max-width:44rem;margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.3rem,8vw,3.6rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,5vw,2.1rem)}
+h3{font-size:1.3rem}
+p{margin:0}
+a{color:var(--bark)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.mono{font-family:var(--mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+
+header.hero{padding-block:3rem 2rem;display:grid;gap:1.1rem;border-bottom:1px solid var(--line)}
+.hero .kicker{color:var(--bark)}
+.hero .lead{font-size:1.2rem;max-width:36rem}
+.timeline{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.timeline a{font-family:var(--mono);font-size:.78rem;text-decoration:none;color:var(--ink);background:var(--surface);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem}
+.timeline a b{color:var(--bark);font-weight:500}
+
+section.block{padding-block:2.6rem 0;display:grid;gap:1.1rem}
+.block-head{display:grid;gap:.35rem}
+.block-head .mono{color:var(--bark)}
+.prose{display:grid;gap:.9rem;max-width:40rem}
+
+.big-idea{background:var(--bark);color:var(--bg);padding:1.3rem 1.3rem;border-radius:4px;display:grid;gap:.5rem}
+.big-idea p{font-size:1.2rem;font-weight:700;line-height:1.4}
+.big-idea .mono{opacity:.8}
+
+.triad{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.7rem}
+.triad div{border-top:3px solid var(--leaf);padding-top:.6rem;display:grid;gap:.2rem}
+.triad b{font-family:var(--display);font-weight:400;font-size:1.05rem}
+.triad span{color:var(--muted);font-size:.95rem}
+
+.case{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1.2rem;display:grid;gap:.85rem}
+.case-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.4rem}
+.case-top .mono{color:var(--muted)}
+.stat{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem;border-left:3px solid var(--bark);padding-left:.8rem}
+.stat strong{font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--bark);font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:.95rem}
+.rows{display:grid;gap:.55rem}
+.row{display:grid;grid-template-columns:6.5rem 1fr;gap:.6rem}
+.row > span:first-child{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:.25rem}
+.row > *{min-width:0}
+.row.rajate{background:var(--leaf-soft);margin-inline:-.5rem;padding:.55rem .5rem;border-radius:3px}
+.row.rajate > span:first-child{color:var(--leaf)}
+.row.dark > span:first-child{color:var(--bark)}
+@media (max-width:30rem){.row{grid-template-columns:1fr;gap:.1rem}}
+
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:4px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.95rem}
+th,td{text-align:left;padding:.65rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+tr:last-child td{border-bottom:0}
+td b{font-family:var(--display);font-weight:400}
+
+.line-test{border:2px solid var(--leaf);border-radius:4px;padding:1.1rem;display:grid;gap:.5rem;background:var(--leaf-soft)}
+.line-test p.q{font-size:1.15rem;font-weight:700}
+
+.quiz{display:grid;gap:.7rem}
+.qitem{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1rem;display:grid;gap:.6rem}
+.qbtns{display:flex;flex-wrap:wrap;gap:.5rem}
+.qbtns button{font:inherit;font-size:.95rem;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:.4rem .9rem}
+.qbtns button[aria-pressed="true"]{border-color:var(--ink);font-weight:700}
+.qans{font-size:.97rem;border-left:3px solid var(--leaf);padding-left:.7rem}
+.qans.bad{border-left-color:var(--bark)}
+
+.plan{display:grid;gap:.7rem}
+.plan-item{display:grid;grid-template-columns:2.2rem 1fr;gap:.7rem;align-items:start}
+.plan-item .n{font-family:var(--display);font-size:1.3rem;color:var(--leaf);line-height:1.2}
+.plan-item > div{display:grid;gap:.2rem;min-width:0}
+.plan-item b{font-size:1.05rem}
+.plan-item .measure{font-size:.92rem;color:var(--muted)}
+
+.risks{display:grid;gap:.6rem}
+.risk{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:.9rem}
+.risk > div{min-width:0}
+.risk .mono{display:block;margin-bottom:.2rem}
+.risk .r .mono{color:var(--bark)} .risk .s .mono{color:var(--leaf)}
+@media (max-width:30rem){.risk{grid-template-columns:1fr}}
+
+.homework{background:var(--ink);color:var(--bg);border-radius:4px;padding:1.3rem;display:grid;gap:.7rem}
+.homework ol{margin:0;padding-left:1.3rem;display:grid;gap:.45rem}
+.homework .mono{color:var(--bg);opacity:.75}
+
+footer{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--line);display:grid;gap:.6rem;font-size:.9rem;color:var(--muted)}
+footer ul{margin:0;padding-left:1.1rem;display:grid;gap:.25rem}
+footer a{color:var(--muted)}
+.note{font-size:.9rem;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<style>
+.copy{font-family:var(--display);font-size:1.15rem;line-height:1.25;color:var(--bark);border-left:3px solid var(--bark);padding-left:.8rem}
+.why{display:grid;gap:.7rem}
+.why-layer{display:grid;grid-template-columns:7.5rem 1fr;gap:.8rem;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1rem}
+.why-layer > *{min-width:0}
+.why-layer .mono{color:var(--leaf);padding-top:.2rem}
+@media (max-width:30rem){.why-layer{grid-template-columns:1fr;gap:.2rem}}
+.calc{font-family:var(--mono);font-size:.85rem;background:var(--bark-soft);border-radius:3px;padding:.7rem .8rem;line-height:1.7;font-variant-numeric:tabular-nums}
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <span class="mono kicker">Clase 02 · La vuelta de tuerca · sigue a la clase 01</span>
+  <h1>Rájate contra lo de siempre</h1>
+  <p class="lead">Las mismas siete historias, pero ahora con una jugada propia para Rájate en cada una. La meta es influir en cómo la gente ve la marca, no vender un producto.</p>
+  <nav class="timeline" aria-label="Partes de la clase">
+    <a href="#cambio"><b>1</b> Lo que corregiste</a>
+    <a href="#porque"><b>2</b> El porqué de Rájate</a>
+    <a href="#jugadas"><b>3</b> 7 jugadas</a>
+    <a href="#escenario"><b>4</b> Diseñar el escenario</a>
+    <a href="#riesgos"><b>5</b> Riesgos</a>
+    <a href="#decidir"><b>6</b> Para decidir</a>
+  </nav>
+</header>
+
+<section class="block" id="cambio">
+  <div class="block-head"><span class="mono">Parte 1</span><h2>Lo que corregiste</h2></div>
+  <div class="rows">
+    <div class="row"><span>Antes</span><p>Propuse quedarnos con el viernes como ocasión fija.</p></div>
+    <div class="row rajate"><span>Ahora</span><p>Todos se rajan en feriados. Lo disruptivo es rajarse <b>un día cualquiera</b>. Tenías razón, y además tiene una ventaja de negocio: los días flojos son los que más necesitan ventas.</p></div>
+    <div class="row"><span>Antes</span><p>Vender el producto: el brisket, las salsas.</p></div>
+    <div class="row rajate"><span>Ahora</span><p>Vender <b>cómo se ve la marca</b>. El producto es la prueba, no el mensaje.</p></div>
+    <div class="row dark"><span>Sacado</span><p>"Ningún brisket queda igual a otro". Asusta más de lo que atrae. Lo que se dice es lo contrario: constancia.</p></div>
+  </div>
+</section>
+
+<section class="block" id="porque">
+  <div class="block-head"><span class="mono">Parte 2</span><h2>¿Por qué alguien elegiría Rájate?</h2></div>
+  <p class="prose">El ahumado y los sabores intensos no bastan: otros pueden ofrecerlos. Lo que diferencia a Rájate son tres capas juntas, y ninguna se puede copiar sola:</p>
+  <div class="why">
+    <div class="why-layer"><span class="mono">Lo que se hace</span><p><b>Un oficio que no se puede copiar.</b> Cualquiera puede hacer un brisket. Ninguno va a salir como el tuyo, porque el sazón y la constancia con la temperatura son tuyos. Es lo que la fórmula secreta es para Coca-Cola.</p></div>
+    <div class="why-layer"><span class="mono">Lo que provoca</span><p><b>Rajarse es dar.</b> El nombre ya es marketing: se adueña de una palabra chilena que significa gastar en otro. Nadie compra Rájate para sí mismo; lo compra para quedar como el que invitó.</p></div>
+    <div class="why-layer"><span class="mono">Para quién</span><p><b>Sin etiqueta.</b> Ni gourmet ni popular, ni de ricos ni de pobres. El con plata, el sin plata, el freak y el intelectual se sientan a la misma mesa. Aquí no hay identidad: solo hay Rájate.</p></div>
+  </div>
+  <div class="big-idea">
+    <span class="mono">En una frase (propuesta)</span>
+    <p>Un sabor que solo hace Rájate, para regalárselo a cualquiera, cualquier día.</p>
+  </div>
+  <p class="prose note">"Sin etiqueta" tiene doble sentido en Chile: no te pone rótulo y no es "de etiqueta" (formal). Calza con "nunca gourmet ni pretencioso". La versión cruda para TikTok podría ser "a la cresta las etiquetas".</p>
+</section>
+
+<section class="block" id="jugadas">
+  <div class="block-head"><span class="mono">Parte 3</span><h2>Siete jugadas</h2></div>
+  <p class="prose">Cada caso de la clase 01, dado vuelta. Ojo: las frases son borradores para probar, no son definitivas.</p>
+
+  <article class="case">
+    <div class="case-top"><h3>1. La mano no tiene clase</h3><span class="mono">Da vuelta a Cutex</span></div>
+    <div class="rows">
+      <div class="row"><span>El caso</span><p>Cutex usó las manos para <b>separar</b> clases: unas manos cuidadas decían quién eras.</p></div>
+      <div class="row rajate"><span>La jugada</span><p>Rájate usa la mano para <b>borrar</b> las clases. Una mano con callos, una con las uñas pintadas, una tatuada y una de oficina: todas hacen el mismo 🤙 y todas toman el mismo sándwich.</p></div>
+      <div class="row"><span>Cómo se ve</span><p>Serie de reels "Manos": solo manos, sin caras. Son personas reales del local, cada una agarrando su pedido y terminando en 🤙.</p></div>
+    </div>
+    <p class="copy">Sin etiqueta. Solo Rájate. 🤙</p>
+    <div class="rows"><div class="row"><span>Medir</span><p>Compartidos por reel, y comentarios del tipo "esa es mi mano".</p></div></div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>2. El Codo</h3><span class="mono">Da vuelta a Listerine</span></div>
+    <div class="rows">
+      <div class="row"><span>El caso</span><p>Listerine le puso nombre a un problema (la halitosis) y vendió la cura.</p></div>
+      <div class="row rajate"><span>La jugada</span><p>Le ponemos cara al que no se raja: <b>El Codo</b>. En Chile la palabra ya existe y todos tienen uno en el grupo. Es un personaje fijo de la marca y Rájate es su cura.</p></div>
+      <div class="row"><span>Cómo es</span><p>Pregunta "¿cuánto es lo mío?". Llega con las manos vacías. Se come la última papa sin ofrecer. Dice "la próxima invito yo" y nunca hay próxima. No se ríe, no se queda y no disfruta.</p></div>
+      <div class="row"><span>Cómo se ve</span><p>Reels "Señales de que eres el codo del grupo" que terminan con la invitación a etiquetarlo. Una vez al mes, un codo se rehabilita: se raja y lo celebramos.</p></div>
+      <div class="row dark"><span>Clave ética</span><p>Listerine humillaba al cliente. Aquí el codo nunca es el cliente: es el amigo que el cliente etiqueta, con cariño. Nos reímos con él, no de él, y siempre puede rajarse.</p></div>
+    </div>
+    <p class="copy">Todos tenemos un amigo codo. Etiquétalo. Él sabe lo que tiene que hacer.</p>
+    <div class="rows"><div class="row"><span>Medir</span><p>Cuántas etiquetas y comentarios saca cada reel. Es el número que más mueve el algoritmo.</p></div></div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>3. El registro del humo</h3><span class="mono">Da vuelta a Bernays</span></div>
+    <div class="rows">
+      <div class="row"><span>El caso</span><p>Bernays pidió prestada la autoridad de los médicos para decir algo que ellos no dijeron.</p></div>
+      <div class="row rajate"><span>La jugada</span><p>Nuestra autoridad es propia y se puede ver. Cada caja lleva una etiqueta de lote con la fecha, las horas reales en el humo, la temperatura y quién sazonó, igual que una botella de vino. Y las porciones van numeradas.</p></div>
+      <div class="row"><span>Cómo se ve</span><p>En la caja: "Lote 23 · porción 14 de 40 · sazonó Rafa". En historias de Instagram, todos los días: "El humo de hoy", con el termómetro y cuántas porciones quedan.</p></div>
+      <div class="row"><span>Por qué funciona</span><p>Junta tres cosas en un papel: autoridad (el oficio medido), escasez real (el stock diario a la vista) y algo que solo Rájate hace.</p></div>
+    </div>
+    <p class="copy">Cualquiera puede hacer un brisket. Este, solo Rájate.</p>
+    <div class="rows"><div class="row"><span>Medir</span><p>Si las porciones se agotan antes del cierre y cuánta gente pregunta por el proceso.</p></div></div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>4. No llegues con las manos vacías</h3><span class="mono">Da vuelta a De Beers</span></div>
+    <div class="rows">
+      <div class="row"><span>El caso</span><p>De Beers inventó una norma social desde cero: la novia sin anillo de diamante quedaba mal.</p></div>
+      <div class="row rajate"><span>La jugada</span><p>No hay que inventarla, porque la norma ya existe en Chile: "no se llega con las manos vacías". Nos adueñamos de ella. Rájate se vuelve lo que llevas cuando te invitan. Las manos vacías son las del Codo; la mano llena es la 🤙.</p></div>
+      <div class="row"><span>La regla</span><p>De Beers dijo cuánto gastar ("dos sueldos"). Nosotros decimos cuánto llevar con la pregunta de siempre, "¿pa' cuántos?", y la caja sale sola.</p></div>
+    </div>
+    <p class="copy">No llegues con las manos vacías. Llega con la mano. 🤙</p>
+    <div class="rows"><div class="row"><span>Medir</span><p>En WhatsApp, cuántos pedidos son "para llevar a una casa". Se anota en la base de datos de clientes.</p></div></div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>5. Rájate un martes</h3><span class="mono">Da vuelta a KFC (tu idea)</span></div>
+    <div class="rows">
+      <div class="row"><span>El caso</span><p>KFC se adueñó de una fecha del calendario: la Navidad.</p></div>
+      <div class="row rajate"><span>La jugada</span><p>Le peleamos al calendario. Rajarse el 18 o en Año Nuevo lo hace cualquiera. Rajarse un lunes o un miércoles en la noche te deja como alguien que sorprende. La sorpresa es lo que más se recuerda: es el "pico" del que habla Kahneman.</p></div>
+      <div class="row"><span>Cómo se ve</span><p>"Miércoles de película": cada miércoles Rájate recomienda una película y una caja para verla. Es contenido útil, como la guía Michelin, y la excusa ya va armada.</p></div>
+      <div class="row"><span>Lo que sí se guarda de KFC</span><p>La constancia. Lo que se repite siempre no es una fecha, es el mensaje: "cualquier día es día de rajarse", con el mismo gesto 🤙.</p></div>
+    </div>
+    <p class="copy">Todos se rajan para el 18. Los de verdad se rajan un martes.</p>
+    <div class="calc">Ejemplo para medir, no es una meta:<br>5 pedidos extra × $20.000 × 3 días flojos × 4 semanas<br>= $1.200.000 al mes en ventas</div>
+    <div class="rows"><div class="row"><span>Medir</span><p>Ventas de lunes a miércoles contra las semanas sin campaña. La base es el pollo: hoy vende 10 a 20 diarios a $20.000.</p></div></div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>6. El desafío de lo de siempre</h3><span class="mono">Da vuelta a Coca-Cola contra Pepsi</span></div>
+    <div class="rows">
+      <div class="row"><span>El caso</span><p>Pepsi eligió un enemigo y lo desafió en la calle.</p></div>
+      <div class="row rajate"><span>La jugada</span><p>Nuestro enemigo no es otra marca: es <b>lo de siempre</b> (el churrasco, el completo, el italiano). No atacamos esa comida, que todos queremos. Atacamos la rutina. Es "Atrévete" convertido en campaña.</p></div>
+      <div class="row"><span>Cómo se ve</span><p>Videos en la calle: "¿Cuándo fue la última vez que comiste algo nuevo?". Al que no se acuerda le regalamos una Caja Atrévete mini y grabamos su primera mascada.</p></div>
+    </div>
+    <p class="copy">El completo es como tu ex: lo quieres, pero ya sabes cómo termina.</p>
+    <div class="rows"><div class="row"><span>Medir</span><p>Reproducciones completas del video y clientes nuevos que llegan diciendo "vi el desafío".</p></div></div>
+  </article>
+
+  <article class="case">
+    <div class="case-top"><h3>7. La comida rápida más lenta de Chile</h3><span class="mono">Da vuelta a Michelin</span></div>
+    <div class="rows">
+      <div class="row"><span>El caso</span><p>Michelin convirtió el viaje en el producto: no vendía neumáticos, vendía el destino.</p></div>
+      <div class="row rajate"><span>La jugada</span><p>Convertimos <b>el tiempo</b> en el producto. "La nueva comida rápida" esconde una paradoja: es rápida para ti porque nosotros ya esperamos las horas por ti. Esa contradicción intriga ("que te haga creer, pero no te deje la certeza").</p></div>
+      <div class="row"><span>Cómo se ve</span><p>Un timelapse: todas las horas del ahumado apretadas en 15 segundos, que termina con la caja llegando en minutos. Al final, en pantalla, las horas reales medidas.</p></div>
+    </div>
+    <p class="copy">Rápida para ti. Lenta para nosotros.</p>
+    <div class="rows"><div class="row"><span>Medir</span><p>Cuánta gente ve el video hasta el final y cuántos lo guardan.</p></div></div>
+  </article>
+</section>
+
+<section class="block" id="escenario">
+  <div class="block-head"><span class="mono">Parte 4</span><h2>Manipular la situación, no a la persona</h2></div>
+  <div class="prose">
+    <p>Lo que planteaste tiene nombre y hasta un premio Nobel: <b>arquitectura de decisión</b> (Richard Thaler, Nobel de Economía 2017) y <b>pre-suasión</b> (Cialdini). Tú no cambias a la persona. Cambias el escenario donde decide, y la persona decide sola.</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Escenario que armamos</th><th>Qué provoca</th></tr></thead>
+      <tbody>
+        <tr><td><b>"¿Pa' cuántos?" primero</b></td><td>Piensa en compartir antes de pensar en el precio</td></tr>
+        <tr><td><b>El Codo antes de la oferta</b></td><td>Después de reírse del codo, nadie quiere ser el codo</td></tr>
+        <tr><td><b>Porción 14 de 40</b></td><td>El stock real se vuelve visible y da urgencia sin mentir</td></tr>
+        <tr><td><b>Abrir la caja como un show</b></td><td>El que la abre se lleva el aplauso y la foto sale sola</td></tr>
+        <tr><td><b>La caja de un miércoles cualquiera</b></td><td>Sorpresa: el momento se recuerda más que el sabor</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="line-test">
+    <span class="mono">La regla</span>
+    <p class="q">Arma el escenario todo lo que quieras. La verdad no se toca.</p>
+    <p>El lote, las horas, las porciones y las caras son siempre reales. Si eso se cumple, diseñar la situación es influir. Si se inventa un dato, es engañar, y el SERNAC multa.</p>
+  </div>
+</section>
+
+<section class="block" id="riesgos">
+  <div class="block-head"><span class="mono">Parte 5</span><h2>Riesgos y cómo resolverlos</h2></div>
+  <div class="risks">
+    <div class="risk"><div class="r"><span class="mono">Riesgo</span>Pegarle al completo puede picar: es comida querida en Chile.</div><div class="s"><span class="mono">Solución</span>Atacar la rutina, nunca la comida ni a quien la vende. Con humor de ex, no con desprecio. Y nunca nombrar a un local de la competencia.</div></div>
+    <div class="risk"><div class="r"><span class="mono">Riesgo</span>Que El Codo se lea como burla a la gente con poca plata.</div><div class="s"><span class="mono">Solución</span>El codo no es el que no tiene plata, es el que no comparte. El Codo con plata es el más chistoso. Y en la Caja Atrévete hay precios para que cualquiera pueda rajarse.</div></div>
+    <div class="risk"><div class="r"><span class="mono">Riesgo</span>Que "cualquier día" diluya la memoria. Byron Sharp dice que la marca necesita un disparador fijo.</div><div class="s"><span class="mono">Solución</span>El disparador fijo no es un día, es el gesto 🤙. Se repite igual en todas las piezas.</div></div>
+    <div class="risk"><div class="r"><span class="mono">Riesgo</span>Que la etiqueta de lote se vuelva un adorno que nadie llena.</div><div class="s"><span class="mono">Solución</span>Si no hay registro real de la temperatura y las horas, no se imprime. Se parte con un cuaderno y un termómetro desde la preapertura.</div></div>
+    <div class="risk"><div class="r"><span class="mono">Riesgo</span>Siete jugadas a la vez es demasiado para la apertura.</div><div class="s"><span class="mono">Solución</span>Para abrir, tres: El Codo, el registro del humo y Rájate un martes. Las otras cuatro van después, una por mes.</div></div>
+  </div>
+</section>
+
+<section class="block" id="decidir">
+  <div class="block-head"><span class="mono">Parte 6</span><h2>Para que decidas tú</h2></div>
+  <div class="homework">
+    <span class="mono">Antes de meterlo al Plan de Apertura</span>
+    <ol>
+      <li>¿El personaje se llama El Codo o prefieres otro nombre (el apretado, el que nunca se raja)?</li>
+      <li>¿"Sin etiqueta" te representa como la idea de identidad, o la quieres más cruda?</li>
+      <li>¿Qué día flojo atacamos primero: lunes, martes o el miércoles de película?</li>
+      <li>¿Estás de acuerdo con abrir solo con las tres jugadas de la parte 5?</li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  <p>Viene de la <a href="https://claude.ai/artifact/4cpQAvMpR3K7CoFHA7zht8" target="_blank" rel="noopener">clase 01</a>, que tiene las historias completas con sus fuentes. Las frases de esta página son borradores para testear con pedidos reales. El ejemplo de $1.200.000 es solo para explicar cómo se mide, no es una proyección.</p>
+</footer>
+
+</div>

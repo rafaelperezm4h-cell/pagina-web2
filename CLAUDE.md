@@ -6,6 +6,7 @@ Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle viv
 - **Rafa**, dueño de **Rájate**: carnes ahumadas y comida rápida. Nació en **Chillán Viejo (Ñuble)**; hoy el mercado es **Gran Concepción**, con un local que lleva su hermano. Rafa es supervisor de obras civiles, ahora trabaja en Puerto Natales y es emprendedor con varios proyectos. Trabaja desde el celular y dicta por voz.
 - Háblale en español de Chile, simple y directo. Todo término en inglés va traducido entre paréntesis.
 - Interpreta la intención y avanza: no lo llenes de preguntas.
+- **Sus ejemplos son chispa, no molde:** no los copies tal cual ni los tomes como decisiones. Propón ideas tuyas, sin jerga, y cuida mucho las frases.
 - Primero los números (en CLP), crítica honesta y cada riesgo con su solución.
 - Itera con referencias, dale tu opinión con una recomendación y muéstrale el resultado visual ya revisado. Espera versiones mejoradas, no el primer borrador.
 - **Rájate es solo comida.** Grano & Miga, Inmolados y la agencia son proyectos aparte: pregunta antes de mezclar.
@@ -19,7 +20,7 @@ Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle viv
 ## Protocolo de memoria (obligatorio)
 1. **Al empezar:** si continúa un trabajo anterior, lee la sesión más reciente en `memoria/sesiones/` (o usa la skill `retomar`).
 2. **Durante:** cuando decida, corrija o rechace algo, anótalo enseguida en `memoria/aprendizajes.md` o en `memoria/decisiones.md`.
-3. **Al terminar** (o si te dice "guarda" / "guárdalo en la memoria"): usa la skill `guardar-memoria`. Resume la sesión, actualiza los aprendizajes, sube los cambios y deja el PR listo para que lo apruebe.
+3. **Al terminar, y solo con su ok** ("ok", "sube", "guarda"): usa la skill `guardar-memoria`. Resume la sesión, actualiza los aprendizajes, sube los cambios y deja el PR listo para que lo apruebe. **Nunca subas nada sin su ok.**
 
 ## Dónde está cada cosa
 - `memoria/aprendizajes.md`: preferencias aprendidas, con evidencia y nivel de confianza.
