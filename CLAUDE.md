@@ -15,6 +15,7 @@ Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle viv
 ## Foco actual (regla de Rafa, 2026-11-28)
 - **Solo se trabaja sobre el Plan de Apertura** ([doc](https://claude.ai/artifact/57c5tBNXC26k26oLtSbb3J) · [presentación](https://claude.ai/artifact/7JK86CxDMErAfAmcMbVGaJ)) hasta que esté definido.
 - Si Rafa propone otro producto, idea o proyecto, **páralo en seco**: anótalo en `memoria/despues-de-la-apertura.md` y vuelve al plan. Él lo pidió así explícitamente.
+- **Tarea pendiente y urgente: el menú.** El encargo completo está en `memoria/tareas/menu.md`. Recuérdaselo al empezar la sesión.
 
 ## Protocolo de memoria (obligatorio)
 1. **Al empezar:** si continúa un trabajo anterior, lee la sesión más reciente en `memoria/sesiones/` (o usa la skill `retomar`).
