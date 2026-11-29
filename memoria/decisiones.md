@@ -2,6 +2,10 @@
 
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
+## 2026-11-29
+- **Completo Rájate eliminado** del menú, en todas sus versiones (Rafa). Sándwiches: brisket y pulled pork.
+- Se empieza a armar el **menú**: primero Rafa valida la lista de productos; después se investigan precios con fuentes (no inventar) y se bajan fotos gratis.
+
 ## 2026-11-28 (plan de apertura)
 - **Regla de foco:** solo se trabaja el Plan de Apertura hasta que esté definido. Ideas nuevas van a `despues-de-la-apertura.md`.
 - Rafa decide **cortar el soñar y enfocarse en la apertura del local**. Kimchi, Fusión K, Línea Mar, sushi, mariscos y tortas pasan al **Rájate Lab** (mes 2 en adelante).
