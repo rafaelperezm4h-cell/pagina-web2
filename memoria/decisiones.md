@@ -2,6 +2,16 @@
 
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
+## 2026-11-29 (clase de marketing y campañas de apertura)
+- **Clase 01** de marketing (30 min): https://claude.ai/artifact/4cpQAvMpR3K7CoFHA7zht8. **Clase 02**: https://claude.ai/artifact/HeWpBpf4WuC5ncfNN7um81, **superada**: sus jugadas quedaron rechazadas o eran ejemplos.
+- **Idea central aprobada:** Rájate es cuando la promesa se cumple, con intención o porque sale del momento.
+- **Descartado:** la tocata ("Rájate en vivo"), El Codo, "no llegues con las manos vacías" y el "Día Nacional del Rajao" como campaña (era un ejemplo).
+- **Le gustaron las 10 propuestas presenciales de apertura**, con su corrección de los QR. Falta que elija cuáles se desarrollan. Detalle: `analisis/2026-11-29_publicidad-de-conducta-y-redes.md`.
+- **Prioridad:** llevar las campañas a Instagram, TikTok, Facebook y YouTube.
+- **Reparto "donde estés" y a la hora elegida:** no se ofrece todavía (anotado en `despues-de-la-apertura.md`).
+- **Tiempo de respuesta máximo:** 30 minutos, según el sector.
+- **Regla:** no se sube nada al repo sin el ok de Rafa.
+
 ## 2026-11-29
 - **Pollo:** entero, con **medio pollo** como opción debajo (no como producto aparte).
 - **Aderezos:** el menú tiene un apartado propio; las BBQ de fruta van ahí.
