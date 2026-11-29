@@ -45,3 +45,6 @@ Propuesta para la apertura: partir solo con la 2, la 3 y la 5. Faltan 4 decision
 - **Rechazadas:** 2 (El Codo), 4 (manos vacías) y la frase del oficio.
 - **Todas las frases le parecieron malas.** La lección: escribir muchas, filtrar y mostrar pocas; cortas, de la calle, con giro y pensadas para una pieza concreta.
 - **Para la próxima tanda pedí:** sus referencias, audios con su voz, palabras reales de clientes y fotos o videos reales.
+
+## Estado al cierre (2026-11-29)
+El trabajo siguió en `2026-11-29_publicidad-de-conducta-y-redes.md`. Las jugadas de la clase 02 quedaron rechazadas o eran ejemplos de Rafa: no usarlas como base.
