@@ -60,6 +60,10 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | Quiere **ponerle nombre a la gente que no se raja** (como Listerine con la halitosis): cómo es la gente que no comparte ni disfruta. | Dicho directo | media | 2026-11-29 |
 | "Manipular las situaciones para influir" = **diseñar el escenario** (el momento, el orden y la pregunta), sin engañar a la persona. | Dicho directo; interpretación de Claude | media | 2026-11-29 |
 | Las aplicaciones de la clase 1 le parecieron **muy básicas**: quiere giros más innovadores, no lo obvio. | "está muy básico" | alta | 2026-11-29 |
+| **Las frases de la clase 02 no le sirvieron:** "no son marketeables ni instagrameables". Explicaban la estrategia en vez de pegar. Escribir frases cortas, con palabras de la calle y un giro, pensadas para una imagen. | "tan malas las frases… tan pésimas" | alta | 2026-11-29 |
+| **Rechazó "El Codo"** (no lo entendió) y "Etiqueta al codo de tu grupo". | "nada que ver" | alta | 2026-11-29 |
+| **Rechazó "No llegues con las manos vacías / Llega con la mano 🤙"** y la frase "un oficio que no se copia, tu sazón". | "No, tampoco" | alta | 2026-11-29 |
+| **Sí le gustaron dos conceptos:** el registro del humo (la caja con su lote) y "Rájate un martes". Las frases de esos conceptos, no. | "ya eso sí"; "ya sí está bien" | alta | 2026-11-29 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Su vocabulario

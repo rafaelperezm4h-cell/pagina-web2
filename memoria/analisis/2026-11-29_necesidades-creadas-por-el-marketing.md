@@ -39,3 +39,9 @@ Clase 02: https://claude.ai/artifact/HeWpBpf4WuC5ncfNN7um81 (`clases/clase-02-ra
 6. **El desafío de lo de siempre** (da vuelta a Coca-Cola contra Pepsi): el enemigo es la rutina, no el completo.
 7. **La comida rápida más lenta de Chile** (da vuelta a Michelin): el tiempo es el producto.
 Propuesta para la apertura: partir solo con la 2, la 3 y la 5. Faltan 4 decisiones de Rafa (las de la parte 6 de la clase).
+
+## Reacción de Rafa a la clase 02 (2026-11-29)
+- **Se quedan como concepto:** 3 (registro del humo / lote) y 5 (Rájate un martes).
+- **Rechazadas:** 2 (El Codo), 4 (manos vacías) y la frase del oficio.
+- **Todas las frases le parecieron malas.** La lección: escribir muchas, filtrar y mostrar pocas; cortas, de la calle, con giro y pensadas para una pieza concreta.
+- **Para la próxima tanda pedí:** sus referencias, audios con su voz, palabras reales de clientes y fotos o videos reales.
