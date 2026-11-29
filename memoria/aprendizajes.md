@@ -50,6 +50,7 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | Antes de dejar fuera un producto clásico (alitas, brisket), **preguntar**: para él son pilares de la carta. | Corrigió dos veces el plan | alta | 2026-11-28 |
 | **Se dispersa con ideas nuevas y lo sabe:** pidió que lo pare en seco y que se trabaje solo el Plan de Apertura hasta definirlo. | "te prohíbo que avancemos" | alta | 2026-11-28 |
 | Al hablar usa **ejemplos** de montos o productos para explicar; no son decisiones. | Lo aclaró varias veces | alta | 2026-11-28 |
+| Piensa los productos por **contraste y color**: corta lo dulce con algo salado o ácido (ajo asado, encurtidos) y quiere vegetales de colores (pimentón verde, rojo y amarillo). | Corrigió la hawaiana: "es como mucho dulce" | alta | 2026-11-29 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Su vocabulario

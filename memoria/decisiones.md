@@ -7,6 +7,8 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 - **Aderezos:** el menú tiene un apartado propio; las BBQ de fruta van ahí.
 - **Pizzas:** pepperoni, ahumada, vegetariana y una dulce tipo hawaiana estilo Rájate (propuesta: el cliente arma su trío con 3 de los 4).
 - **Menú:** para imprimir y para WhatsApp.
+- **Pollo crispy = un solo producto** (pollo apanado y crispy son lo mismo).
+- Antes de crear productos nuevos se definen las combinaciones: despensa (panes, quesos, vegetales, preparaciones de la casa) y armado de cada producto. Está en el doc, sección "Armado".
 - **Completo Rájate eliminado** del menú, en todas sus versiones (Rafa). Sándwiches: brisket y pulled pork.
 - Se empieza a armar el **menú**: primero Rafa valida la lista de productos; después se investigan precios con fuentes (no inventar) y se bajan fotos gratis.
 
