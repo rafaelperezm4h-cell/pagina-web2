@@ -7,6 +7,9 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 - **Aderezos:** el menú tiene un apartado propio; las BBQ de fruta van ahí.
 - **Pizzas:** pepperoni, ahumada, vegetariana y una dulce tipo hawaiana estilo Rájate (propuesta: el cliente arma su trío con 3 de los 4).
 - **Menú:** para imprimir y para WhatsApp.
+- **Sección Papas** (pilar): papas fritas solas + 4 de la casa: las de Rafa (encebollado, carne y longaniza; "es mía, la quiero vender"), Chorrillana Rájate (carnes ahumadas), Las de colores (queso, porotos negros, choclo, pimentón; nombre por definir, no "tropical" porque suena dulce) y Queso y tocino.
+- **Mermelada de tocino con whisky** entra a las preparaciones de la casa (propuesta: en La Humo y como agregado).
+- Colección de salsas en frasquitos: negocio para después (confirmado por Rafa).
 - **Hamburguesas = solo de carne** (3: La Rájate, La Humo, La Fuego). **El pollo crispy va en sándwiches** (Rafa: "una hamburguesa de pollo es un sándwich"). Sándwiches: brisket, pulled pork y pollo crispy.
 - **Aderezos:** 11 salsas desde 3 bases madre (lactonesa, cheddar, BBQ), para iterar en tandas chicas. Incluye lactonesa, ajo, ajo cilantro, cheddar y "Nacho picante" (no se puede llamar Doritos).
 - **Pollo crispy = un solo producto** (pollo apanado y crispy son lo mismo).
