@@ -28,3 +28,14 @@ Prueba antes de publicar: "Si el cliente supiera exactamente lo que hice, ¿se s
 
 ## Pendiente con Rafa
 Responder la tarea: qué ocasión, qué frase fija por un año, qué parte del proceso mostrar la primera semana.
+
+## Versión 2 (después de las correcciones de Rafa)
+Clase 02: https://claude.ai/artifact/HeWpBpf4WuC5ncfNN7um81 (`clases/clase-02-rajate-contra-lo-de-siempre.html`). Son siete jugadas, todas por validar:
+1. **La mano no tiene clase** (da vuelta a Cutex): reels de manos distintas que hacen 🤙. Frase: "Sin etiqueta. Solo Rájate."
+2. **El Codo** (da vuelta a Listerine): personaje del que no se raja, con la invitación a etiquetarlo. Nunca es el cliente.
+3. **El registro del humo** (da vuelta a Bernays): etiqueta de lote en la caja (fecha, horas, temperatura, quién sazonó, porción N de N).
+4. **No llegues con las manos vacías** (da vuelta a De Beers): adueñarse de una norma chilena que ya existe.
+5. **Rájate un martes** (da vuelta a KFC): pelearle al calendario. Miércoles de película. Reemplaza la recomendación de quedarse solo con el viernes.
+6. **El desafío de lo de siempre** (da vuelta a Coca-Cola contra Pepsi): el enemigo es la rutina, no el completo.
+7. **La comida rápida más lenta de Chile** (da vuelta a Michelin): el tiempo es el producto.
+Propuesta para la apertura: partir solo con la 2, la 3 y la 5. Faltan 4 decisiones de Rafa (las de la parte 6 de la clase).

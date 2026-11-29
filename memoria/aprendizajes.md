@@ -50,6 +50,16 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | Antes de dejar fuera un producto clásico (alitas, brisket), **preguntar**: para él son pilares de la carta. | Corrigió dos veces el plan | alta | 2026-11-28 |
 | **Se dispersa con ideas nuevas y lo sabe:** pidió que lo pare en seco y que se trabaje solo el Plan de Apertura hasta definirlo. | "te prohíbo que avancemos" | alta | 2026-11-28 |
 | Al hablar usa **ejemplos** de montos o productos para explicar; no son decisiones. | Lo aclaró varias veces | alta | 2026-11-28 |
+| **Quiere influir en cómo se percibe la marca y la campaña**, más que vender productos uno por uno. | "influir en cómo la gente percibe la campaña y la marca, más que los productos" | alta | 2026-11-29 |
+| **El enemigo es "lo de siempre"**: el churrasco, el completo, el italiano. Pelear como Coca-Cola contra Pepsi. | Dicho directo | alta | 2026-11-29 |
+| **Lo que diferencia a Rájate es el oficio que no se puede copiar:** la constancia en la temperatura y la habilidad para sazonar. "Lo que se hace en Rájate es solo de Rájate." | Dicho directo | alta | 2026-11-29 |
+| **Rechazó el mensaje "ningún brisket queda igual a otro"**: lo ve como un riesgo. Se habla de constancia, no de variación. | "eso igual es un riesgo… mejor eso eliminarlo" | alta | 2026-11-29 |
+| La escasez real por **stock diario** sí va. | Dicho directo | alta | 2026-11-29 |
+| Idea de identidad: **"sin etiqueta"**. Aquí no hay identidad, solo Rájate: el con plata, el sin plata, el freak o el intelectual, todos comen. | "a la verga con la identidad… aquí solo hay Rájate" | media (lo planteó como idea) | 2026-11-29 |
+| **Rajarse en un día común** (un lunes, un miércoles en la noche con una película), no solo en feriados. Es lo disruptivo. Reemplaza mi recomendación de quedarnos solo con el viernes. | "¿por qué no los días lunes?" | alta | 2026-11-29 |
+| Quiere **ponerle nombre a la gente que no se raja** (como Listerine con la halitosis): cómo es la gente que no comparte ni disfruta. | Dicho directo | media | 2026-11-29 |
+| "Manipular las situaciones para influir" = **diseñar el escenario** (el momento, el orden y la pregunta), sin engañar a la persona. | Dicho directo; interpretación de Claude | media | 2026-11-29 |
+| Las aplicaciones de la clase 1 le parecieron **muy básicas**: quiere giros más innovadores, no lo obvio. | "está muy básico" | alta | 2026-11-29 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Su vocabulario
