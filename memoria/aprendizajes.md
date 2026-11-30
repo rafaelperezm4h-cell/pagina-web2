@@ -58,6 +58,8 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | **Antes de proponer campañas, investigar con datos.** | "vas a tener que hacer una investigación" | alta | 2026-11-29 |
 | **No subir nada al repo sin su ok**, y no crear carpetas o archivos de más: gasta créditos. | "no subas nada a GitHub… hasta que yo te diga ok" | alta | 2026-11-29 |
 | Piensa los productos por **contraste y color**: corta lo dulce con algo salado o ácido (ajo asado, encurtidos) y quiere vegetales de colores (pimentón verde, rojo y amarillo). | Corrigió la hawaiana: "es como mucho dulce" | alta | 2026-11-29 |
+| **Si una herramienta falla, buscar otra sola** (otro conector) y solo si no hay alternativa decirle qué conectar. No detenerse a preguntar. | "si una te dice que no, busca con otra" | alta | 2026-11-30 |
+| El menú hecho a mano en HTML le pareció **"súper burdo, súper simple"**: para piezas de redes espera calidad de diseñador (plantillas profesionales, Canva o Adobe Express). | Dicho directo | alta | 2026-11-30 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Marketing y campañas
