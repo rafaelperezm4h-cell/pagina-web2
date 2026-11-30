@@ -13,6 +13,7 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 - **Regla:** no se sube nada al repo sin el ok de Rafa.
 
 ## 2026-11-29
+- **Rájate Sauce = salsa propia, nueva:** oscura y agridulce, entre salsa inglesa y teriyaki sin ser ninguna (idea de Rafa). Propuesta: salsa inglesa, soya, chancaca, vinagre de manzana, ajo y cebolla ahumada; cata en 3 versiones. Va también con sándwiches de jamón, quesos y verduras.
 - **Salsas para atreverse:** "Nacho picante" (base cheddar) pasa a **Mayo nacho** (lactonesa con nachos molidos), como pidió Rafa ("mayonesa Doritos"). **Mayo galleta** (con Oreo) entra **en prueba**: Rafa la va a probar. En el menú no se usan los nombres Doritos ni Oreo (marcas registradas).
 - **Ajo y merkén eliminado** de los aderezos: salió de una nota del Cuaderno que Rafa nunca confirmó ("nunca te he hablado de ajo merquén"). Quedan 11 salsas.
 - **Salsa cevichada** para las alitas, "sí o sí" (base lactonesa con limón, ají amarillo, cilantro, ajo y cebolla morada). Las salsas de las alitas son los mismos aderezos.
