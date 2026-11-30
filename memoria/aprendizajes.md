@@ -27,7 +27,7 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | **"Atrévete, rájate y disfruta" está vigente.** Él nunca lo jubiló; la nota de la Guía Maestra estaba mal. "El humo habla por mí" también existe como gancho. | "yo no sé en qué momento te dije que no" | alta | 2026-11-28 |
 | **Le encanta el logo de bloques vertical "RÁJATE"** ("está filete"). Quiere que conviva con la mano; lo va a ver con un diseñador. | Dicho directo | alta | 2026-11-28 |
 | El rechazo al amarillo/naranjo/negro era para **el fondo y el estilo de la web**, no para el logo de bloques. | Él quiere mantener el logo | media | 2026-11-28 |
-| **Lección:** no tomes como decisión suya algo escrito en sus docs que él no confirmó. Algunos docs tienen notas de otros chats. Ante la duda, pregúntale. | Corrección de la frase | alta | 2026-11-28 |
+| **Lección (confirmada otra vez el 30-11 con el ajo y merkén):** no tomes como decisión suya algo escrito en sus docs que él no confirmó. Algunos docs tienen notas de otros chats. Ante la duda, pregúntale. | Corrección de la frase | alta | 2026-11-28 |
 | El fuego real, el local real y Rafa a cámara valen más que lo generado con IA. | Guía Maestra | alta | 2026-11-08 |
 
 ## Forma de trabajar
