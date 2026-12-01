@@ -67,6 +67,8 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | **Paleta del menú:** pidió naranjo, amarillo y azul oscuro profundo. El rechazo al amarillo y naranjo era con **fondo negro** (look de comida rápida); con azul profundo sí le gusta. | "meter el naranjo, el amarillo y un azul oscuro profundo, que no sea negro" | alta | 2026-12-01 |
 | La frase correcta es **"¿Con quién te vai a rajar?"**, no "¿Para quién te querís rajar?". | Corrigió la portada | alta | 2026-12-01 |
 | Le interesa la **armonía de color** (regla 60-30-10, "agregas un color y la imagen cambia"). Para ahorrar créditos pidió que el trabajo repetitivo lo haga **un modelo más barato** (se delega a Sonnet). | "no uses Opus… usa otro modelo que no me gaste tanto token" | alta | 2026-12-01 |
+| **Rechazó el juego de color en las letras de los títulos** (las 3 versiones: "perdieron toda forma, toda intención") y después el **fondo azul**. Títulos en crema plano. | Dicho directo | alta | 2026-12-01 |
+| **Las tareas de diseño repetitivas van con un modelo más barato** (ayudante Sonnet); Claude solo presenta el resultado. | "para este tipo de tareas tú solo preséntamelo" | alta | 2026-12-01 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Marketing y campañas
