@@ -2,6 +2,9 @@
 
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
+## 2026-12-01
+- **Menú en 6 láminas estilo revista underground** (carnes, hamburguesas, sándwiches, pizzas, aderezos, para tomar): una foto por lámina cargada a una esquina, "Rájate" de fondo, letras y precios chicos, solo manos (sin cuerpos). Rafa pidió esta composición: "no centrar los productos", "no collage". Falta decidir si va lámina de papas y Caja Atrévete.
+
 ## 2026-11-29 (clase de marketing y campañas de apertura)
 - **Clase 01** de marketing (30 min): https://claude.ai/artifact/4cpQAvMpR3K7CoFHA7zht8. **Clase 02**: https://claude.ai/artifact/HeWpBpf4WuC5ncfNN7um81, **superada**: sus jugadas quedaron rechazadas o eran ejemplos.
 - **Idea central aprobada:** Rájate es cuando la promesa se cumple, con intención o porque sale del momento.
