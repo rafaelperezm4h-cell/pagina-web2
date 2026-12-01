@@ -3,6 +3,7 @@
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
 ## 2026-12-01
+- **Títulos del menú:** crema plano y **solo la primera A de cada palabra en el naranjo del logo (#E84218)**. Fondo en evaluación: verde botella, rojo vino o kraft (el azul se descartó).
 - **Menú v2 colores:** fondo **azul oscuro profundo (no negro)**, con **naranjo y amarillo** de acento (pedido de Rafa). Frase de portada: **"¿Con quién te vai a rajar?"**. Sello "carne nacional" en vez de "hecho en la casa". Fotos de papas y pizza con más color.
 - **Encurtidos de la casa** entran al menú (Rafa): cebolla morada encurtida, pepinillos y jalapeño encurtido. Porción extra $800 (precio propuesto).
 - **Menú completo en estilo calle, 9 láminas** (portada con índice, carnes, hamburguesas, sándwiches, pizzas, papas, aderezos y encurtidos, combos y Caja Atrévete, para tomar): sugerencias del chef, tiempos de humo aprox., "por qué" de cada cosa y guía de salsas.
