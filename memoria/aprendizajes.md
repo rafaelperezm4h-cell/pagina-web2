@@ -64,6 +64,8 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | Para el menú: **una foto por lámina, sin collage, el producto descentrado** (cargado a una esquina o cortado por el borde), letras y precios chicos, "Rájate" de fondo y **solo manos, sin cuerpos**. | "esa composición me gustaría" | alta | 2026-12-01 |
 | Las hojas de contacto internas lo confunden: **no mostrarle revisiones de trabajo** como si fueran propuestas. | Creyó que la hoja de contacto era la propuesta | media | 2026-12-01 |
 | **Rechazó el menú elegante y oscuro** (serif fina, fondo negro, mucho aire): "parecía funeraria". Quiere lo **urbano, underground y callejero**: letra de cartel, textura, papel rasgado, cinta, stickers de precio. Las fotos oscuras con manos sí le gustan. | "¿Dónde está lo urbano? ¿Dónde está lo underground?" | alta | 2026-12-01 |
+| **Paleta del menú:** pidió naranjo, amarillo y azul oscuro profundo. El rechazo al amarillo y naranjo era con **fondo negro** (look de comida rápida); con azul profundo sí le gusta. | "meter el naranjo, el amarillo y un azul oscuro profundo, que no sea negro" | alta | 2026-12-01 |
+| La frase correcta es **"¿Con quién te vai a rajar?"**, no "¿Para quién te querís rajar?". | Corrigió la portada | alta | 2026-12-01 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Marketing y campañas

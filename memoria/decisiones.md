@@ -3,6 +3,7 @@
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
 ## 2026-12-01
+- **Menú v2 colores:** fondo **azul oscuro profundo (no negro)**, con **naranjo y amarillo** de acento (pedido de Rafa). Frase de portada: **"¿Con quién te vai a rajar?"**. Sello "carne nacional" en vez de "hecho en la casa". Fotos de papas y pizza con más color.
 - **Encurtidos de la casa** entran al menú (Rafa): cebolla morada encurtida, pepinillos y jalapeño encurtido. Porción extra $800 (precio propuesto).
 - **Menú completo en estilo calle, 9 láminas** (portada con índice, carnes, hamburguesas, sándwiches, pizzas, papas, aderezos y encurtidos, combos y Caja Atrévete, para tomar): sugerencias del chef, tiempos de humo aprox., "por qué" de cada cosa y guía de salsas.
 - **Menú en 6 láminas estilo revista underground** (carnes, hamburguesas, sándwiches, pizzas, aderezos, para tomar): una foto por lámina cargada a una esquina, "Rájate" de fondo, letras y precios chicos, solo manos (sin cuerpos). Rafa pidió esta composición: "no centrar los productos", "no collage". Falta decidir si va lámina de papas y Caja Atrévete.
