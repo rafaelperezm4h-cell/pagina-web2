@@ -3,6 +3,7 @@
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
 ## 2026-12-01
+- **Fondo del menú: amarillo canario (#FFCC00)** ("me gustó"). **Firma de fondo: "ATRÉVETE" repetido en diagonal como marca de agua** (subliminal, antifalsificación), en un amarillo apenas más oscuro. Títulos oscuros con borde amarillo para que no se pierdan sobre fotos oscuras.
 - **Títulos del menú:** crema plano y **solo la primera A de cada palabra en el naranjo del logo (#E84218)**. Fondo en evaluación: verde botella, rojo vino o kraft (el azul se descartó).
 - **Menú v2 colores:** fondo **azul oscuro profundo (no negro)**, con **naranjo y amarillo** de acento (pedido de Rafa). Frase de portada: **"¿Con quién te vai a rajar?"**. Sello "carne nacional" en vez de "hecho en la casa". Fotos de papas y pizza con más color.
 - **Encurtidos de la casa** entran al menú (Rafa): cebolla morada encurtida, pepinillos y jalapeño encurtido. Porción extra $800 (precio propuesto).
