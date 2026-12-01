@@ -2,6 +2,14 @@
 
 Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y, si aplica, dónde está.
 
+## 2026-12-01
+- **Fondo del menú: amarillo canario (#FFCC00)** ("me gustó"). **Firma de fondo: "ATRÉVETE" repetido en diagonal como marca de agua** (subliminal, antifalsificación), en un amarillo apenas más oscuro. Títulos oscuros con borde amarillo para que no se pierdan sobre fotos oscuras.
+- **Títulos del menú:** crema plano y **solo la primera A de cada palabra en el naranjo del logo (#E84218)**. Fondo en evaluación: verde botella, rojo vino o kraft (el azul se descartó).
+- **Menú v2 colores:** fondo **azul oscuro profundo (no negro)**, con **naranjo y amarillo** de acento (pedido de Rafa). Frase de portada: **"¿Con quién te vai a rajar?"**. Sello "carne nacional" en vez de "hecho en la casa". Fotos de papas y pizza con más color.
+- **Encurtidos de la casa** entran al menú (Rafa): cebolla morada encurtida, pepinillos y jalapeño encurtido. Porción extra $800 (precio propuesto).
+- **Menú completo en estilo calle, 9 láminas** (portada con índice, carnes, hamburguesas, sándwiches, pizzas, papas, aderezos y encurtidos, combos y Caja Atrévete, para tomar): sugerencias del chef, tiempos de humo aprox., "por qué" de cada cosa y guía de salsas.
+- **Menú en 6 láminas estilo revista underground** (carnes, hamburguesas, sándwiches, pizzas, aderezos, para tomar): una foto por lámina cargada a una esquina, "Rájate" de fondo, letras y precios chicos, solo manos (sin cuerpos). Rafa pidió esta composición: "no centrar los productos", "no collage". Falta decidir si va lámina de papas y Caja Atrévete.
+
 ## 2026-11-29 (clase de marketing y campañas de apertura)
 - **Clase 01** de marketing (30 min): https://claude.ai/artifact/4cpQAvMpR3K7CoFHA7zht8. **Clase 02**: https://claude.ai/artifact/HeWpBpf4WuC5ncfNN7um81, **superada**: sus jugadas quedaron rechazadas o eran ejemplos.
 - **Idea central aprobada:** Rájate es cuando la promesa se cumple, con intención o porque sale del momento.
@@ -11,6 +19,28 @@ Registro con fecha. Lo más nuevo va arriba. Cada línea dice qué se decidió y
 - **Reparto "donde estés" y a la hora elegida:** no se ofrece todavía (anotado en `despues-de-la-apertura.md`).
 - **Tiempo de respuesta máximo:** 30 minutos, según el sector.
 - **Regla:** no se sube nada al repo sin el ok de Rafa.
+
+## 2026-11-29
+- **Nombres (libertad que dio Rafa, 30-11):** sándwiches El Ahumado (brisket), El Desmechado (pulled pork), El Crujiente (pollo crispy). Papas: Las Chillanejas (encebollado, brisket picado y longaniza de Chillán), Las Revueltas (queso, porotos negros, choclo, pimentón), Las Cochinas (cheddar, tocino, cebolla crispy). Precios sin fuente: los puso Claude, a validar.
+- **Canva:** sin créditos ("quota exceeded", 30-11).
+- **Menú v1 (propuesta):** https://claude.ai/artifact/6CuEQ8YcupFPTsHVBu6eRf. Cada producto se dibuja por capas y el precio va en el plato, la etiqueta o la caja. Precios con fuentes en `analisis/2026-11-30_precios-menu-concepcion.md`. Rafa debe validar.
+- **Rájate Sauce = salsa propia, nueva:** oscura y agridulce, entre salsa inglesa y teriyaki sin ser ninguna (idea de Rafa). Propuesta: salsa inglesa, soya, chancaca, vinagre de manzana, ajo y cebolla ahumada; cata en 3 versiones. Va también con sándwiches de jamón, quesos y verduras.
+- **Salsas para atreverse:** "Nacho picante" (base cheddar) pasa a **Mayo nacho** (lactonesa con nachos molidos), como pidió Rafa ("mayonesa Doritos"). **Mayo galleta** (con Oreo) entra **en prueba**: Rafa la va a probar. En el menú no se usan los nombres Doritos ni Oreo (marcas registradas).
+- **Ajo y merkén eliminado** de los aderezos: salió de una nota del Cuaderno que Rafa nunca confirmó ("nunca te he hablado de ajo merquén"). Quedan 11 salsas.
+- **Salsa cevichada** para las alitas, "sí o sí" (base lactonesa con limón, ají amarillo, cilantro, ajo y cebolla morada). Las salsas de las alitas son los mismos aderezos.
+- **Pollo:** entero, con **medio pollo** como opción debajo (no como producto aparte).
+- **Aderezos:** el menú tiene un apartado propio; las BBQ de fruta van ahí.
+- **Pizzas:** pepperoni, ahumada, vegetariana y una dulce tipo hawaiana estilo Rájate (propuesta: el cliente arma su trío con 3 de los 4).
+- **Menú:** para imprimir y para WhatsApp.
+- **Sección Papas** (pilar): papas fritas solas + 4 de la casa: las de Rafa (encebollado, carne y longaniza; "es mía, la quiero vender"), Chorrillana Rájate (carnes ahumadas), Las de colores (queso, porotos negros, choclo, pimentón; nombre por definir, no "tropical" porque suena dulce) y Queso y tocino.
+- **Mermelada de tocino con whisky** entra a las preparaciones de la casa (propuesta: en La Humo y como agregado).
+- Colección de salsas en frasquitos: negocio para después (confirmado por Rafa).
+- **Hamburguesas = solo de carne** (3: La Rájate, La Humo, La Fuego). **El pollo crispy va en sándwiches** (Rafa: "una hamburguesa de pollo es un sándwich"). Sándwiches: brisket, pulled pork y pollo crispy.
+- **Aderezos:** 11 salsas desde 3 bases madre (lactonesa, cheddar, BBQ), para iterar en tandas chicas. Incluye lactonesa, ajo, ajo cilantro, cheddar y "Nacho picante" (no se puede llamar Doritos).
+- **Pollo crispy = un solo producto** (pollo apanado y crispy son lo mismo).
+- Antes de crear productos nuevos se definen las combinaciones: despensa (panes, quesos, vegetales, preparaciones de la casa) y armado de cada producto. Está en el doc, sección "Armado".
+- **Completo Rájate eliminado** del menú, en todas sus versiones (Rafa). Sándwiches: brisket y pulled pork.
+- Se empieza a armar el **menú**: primero Rafa valida la lista de productos; después se investigan precios con fuentes (no inventar) y se bajan fotos gratis.
 
 ## 2026-11-28 (plan de apertura)
 - **Regla de foco:** solo se trabaja el Plan de Apertura hasta que esté definido. Ideas nuevas van a `despues-de-la-apertura.md`.

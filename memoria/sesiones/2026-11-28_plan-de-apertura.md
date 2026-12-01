@@ -18,3 +18,10 @@
 
 ## Siguiente paso
 Afinar el plan con Rafa sobre el mismo doc. Pendientes clave: confirmar hamburguesas y sándwiches, receta del Completo Rájate, elegir las 3 mini pizzas, pesar un brisket antes y después, cata de las 3 salsas, costear la Caja Atrévete, fecha y sector del local.
+
+## Continuación 2026-11-29 · Lista del menú
+- Completo Rájate eliminado. Hamburguesas solo de carne (La Rájate, La Humo, La Fuego). Sándwiches: brisket, pulled pork y pollo crispy.
+- Pollo entero, con medio pollo como opción. Pizzas: pepperoni, La Ahumada, La Verde y Hawaiana Rájate (con ajo asado y cebolla encurtida para cortar lo dulce).
+- Nuevas secciones en el doc: Armado (despensa y combinaciones), Papas (4 de la casa) y Aderezos (11 salsas desde 3 bases).
+- Mermelada de tocino con whisky como preparación de la casa.
+- **Tarea pendiente:** hacer el menú cuando se renueven los créditos. Encargo en `memoria/tareas/menu.md`.

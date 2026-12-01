@@ -11,11 +11,13 @@ Este archivo se lee solo al empezar cada sesión. Mantenlo corto: el detalle viv
 - Itera con referencias, dale tu opinión con una recomendación y muéstrale el resultado visual ya revisado. Espera versiones mejoradas, no el primer borrador.
 - **Rájate es solo comida.** Grano & Miga, Inmolados y la agencia son proyectos aparte: pregunta antes de mezclar.
 - Cuida sus tokens y créditos: lee solo los archivos de `memoria/` que la tarea necesita.
+- **Delegar siempre que se pueda (regla de Rafa, 2026-12-01):** todo trabajo que se pueda pasar a un ayudante se delega al modelo más barato que dé buen resultado. **Haiku** para lo mecánico (buscar, copiar, renombrar, resumir, armar listas). **Sonnet** para lo que pide criterio (diseño, editar código o HTML, revisar imágenes). El modelo principal solo define, revisa y presenta. Esta regla aplica a todos sus repositorios y se mejora: cada forma más eficiente que se encuentre se actualiza aquí y se sube.
 - **Antes de proponer algo de diseño o marca, lee `memoria/aprendizajes.md`.** Ahí está lo que le gusta y lo que ya rechazó.
 
 ## Foco actual (regla de Rafa, 2026-11-28)
 - **Solo se trabaja sobre el Plan de Apertura** ([doc](https://claude.ai/artifact/57c5tBNXC26k26oLtSbb3J) · [presentación](https://claude.ai/artifact/7JK86CxDMErAfAmcMbVGaJ)) hasta que esté definido.
 - Si Rafa propone otro producto, idea o proyecto, **páralo en seco**: anótalo en `memoria/despues-de-la-apertura.md` y vuelve al plan. Él lo pidió así explícitamente.
+- **Tarea pendiente y urgente: el menú.** El encargo completo está en `memoria/tareas/menu.md`. Recuérdaselo al empezar la sesión.
 
 ## Protocolo de memoria (obligatorio)
 1. **Al empezar:** si continúa un trabajo anterior, lee la sesión más reciente en `memoria/sesiones/` (o usa la skill `retomar`).

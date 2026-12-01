@@ -27,7 +27,7 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | **"Atrévete, rájate y disfruta" está vigente.** Él nunca lo jubiló; la nota de la Guía Maestra estaba mal. "El humo habla por mí" también existe como gancho. | "yo no sé en qué momento te dije que no" | alta | 2026-11-28 |
 | **Le encanta el logo de bloques vertical "RÁJATE"** ("está filete"). Quiere que conviva con la mano; lo va a ver con un diseñador. | Dicho directo | alta | 2026-11-28 |
 | El rechazo al amarillo/naranjo/negro era para **el fondo y el estilo de la web**, no para el logo de bloques. | Él quiere mantener el logo | media | 2026-11-28 |
-| **Lección:** no tomes como decisión suya algo escrito en sus docs que él no confirmó. Algunos docs tienen notas de otros chats. Ante la duda, pregúntale. | Corrección de la frase | alta | 2026-11-28 |
+| **Lección (confirmada otra vez el 30-11 con el ajo y merkén):** no tomes como decisión suya algo escrito en sus docs que él no confirmó. Algunos docs tienen notas de otros chats. Ante la duda, pregúntale. | Corrección de la frase | alta | 2026-11-28 |
 | El fuego real, el local real y Rafa a cámara valen más que lo generado con IA. | Guía Maestra | alta | 2026-11-08 |
 
 ## Forma de trabajar
@@ -57,6 +57,18 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | **Cuidar mucho las frases:** en las propuestas, describir la idea y no inventar eslóganes poco trabajados. | "ten mucho cuidado con tus frases" | alta | 2026-11-29 |
 | **Antes de proponer campañas, investigar con datos.** | "vas a tener que hacer una investigación" | alta | 2026-11-29 |
 | **No subir nada al repo sin su ok**, y no crear carpetas o archivos de más: gasta créditos. | "no subas nada a GitHub… hasta que yo te diga ok" | alta | 2026-11-29 |
+| Piensa los productos por **contraste y color**: corta lo dulce con algo salado o ácido (ajo asado, encurtidos) y quiere vegetales de colores (pimentón verde, rojo y amarillo). | Corrigió la hawaiana: "es como mucho dulce" | alta | 2026-11-29 |
+| **Si una herramienta falla, buscar otra sola** (otro conector) y solo si no hay alternativa decirle qué conectar. No detenerse a preguntar. | "si una te dice que no, busca con otra" | alta | 2026-11-30 |
+| El menú hecho a mano en HTML le pareció **"súper burdo, súper simple"**: para piezas de redes espera calidad de diseñador (plantillas profesionales, Canva o Adobe Express). | Dicho directo | alta | 2026-11-30 |
+| **Le gusta el estilo editorial de revista:** foto oscura con luz baja y cálida, una mano en acción, el nombre enorme en letra serif fina y tres datos chicos abajo. Hecho en 4 posts (brisket, La Humo, El Trío, El Ahumado). | Mandó una referencia de Adobe Express: "sofisticada, los colores, los contrastes, la luz" | alta | 2026-11-30 |
+| Para el menú: **una foto por lámina, sin collage, el producto descentrado** (cargado a una esquina o cortado por el borde), letras y precios chicos, "Rájate" de fondo y **solo manos, sin cuerpos**. | "esa composición me gustaría" | alta | 2026-12-01 |
+| Las hojas de contacto internas lo confunden: **no mostrarle revisiones de trabajo** como si fueran propuestas. | Creyó que la hoja de contacto era la propuesta | media | 2026-12-01 |
+| **Rechazó el menú elegante y oscuro** (serif fina, fondo negro, mucho aire): "parecía funeraria". Quiere lo **urbano, underground y callejero**: letra de cartel, textura, papel rasgado, cinta, stickers de precio. Las fotos oscuras con manos sí le gustan. | "¿Dónde está lo urbano? ¿Dónde está lo underground?" | alta | 2026-12-01 |
+| **Paleta del menú:** pidió naranjo, amarillo y azul oscuro profundo. El rechazo al amarillo y naranjo era con **fondo negro** (look de comida rápida); con azul profundo sí le gusta. | "meter el naranjo, el amarillo y un azul oscuro profundo, que no sea negro" | alta | 2026-12-01 |
+| La frase correcta es **"¿Con quién te vai a rajar?"**, no "¿Para quién te querís rajar?". | Corrigió la portada | alta | 2026-12-01 |
+| Le interesa la **armonía de color** (regla 60-30-10, "agregas un color y la imagen cambia"). Para ahorrar créditos pidió que el trabajo repetitivo lo haga **un modelo más barato** (se delega a Sonnet). | "no uses Opus… usa otro modelo que no me gaste tanto token" | alta | 2026-12-01 |
+| **Rechazó el juego de color en las letras de los títulos** (las 3 versiones: "perdieron toda forma, toda intención") y después el **fondo azul**. Títulos en crema plano. | Dicho directo | alta | 2026-12-01 |
+| **Las tareas de diseño repetitivas van con un modelo más barato** (ayudante Sonnet); Claude solo presenta el resultado. | "para este tipo de tareas tú solo preséntamelo" | alta | 2026-12-01 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Marketing y campañas
