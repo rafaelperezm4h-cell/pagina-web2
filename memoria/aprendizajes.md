@@ -63,6 +63,7 @@ Cuando se confirma, sube la confianza. Si se contradice, corrígelo y anota la f
 | **Le gusta el estilo editorial de revista:** foto oscura con luz baja y cálida, una mano en acción, el nombre enorme en letra serif fina y tres datos chicos abajo. Hecho en 4 posts (brisket, La Humo, El Trío, El Ahumado). | Mandó una referencia de Adobe Express: "sofisticada, los colores, los contrastes, la luz" | alta | 2026-11-30 |
 | Para el menú: **una foto por lámina, sin collage, el producto descentrado** (cargado a una esquina o cortado por el borde), letras y precios chicos, "Rájate" de fondo y **solo manos, sin cuerpos**. | "esa composición me gustaría" | alta | 2026-12-01 |
 | Las hojas de contacto internas lo confunden: **no mostrarle revisiones de trabajo** como si fueran propuestas. | Creyó que la hoja de contacto era la propuesta | media | 2026-12-01 |
+| **Rechazó el menú elegante y oscuro** (serif fina, fondo negro, mucho aire): "parecía funeraria". Quiere lo **urbano, underground y callejero**: letra de cartel, textura, papel rasgado, cinta, stickers de precio. Las fotos oscuras con manos sí le gustan. | "¿Dónde está lo urbano? ¿Dónde está lo underground?" | alta | 2026-12-01 |
 | Usa **Lovable** (plan gratuito, pocos créditos) para prototipos web. | Pidió hacerlo con Lovable | alta | 2026-11-22 |
 
 ## Marketing y campañas
